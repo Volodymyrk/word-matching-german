@@ -5,7 +5,10 @@
         "german": "Stelle",
         "english": "position / job",
         "grammar": "f",
-        "conflicts": ["Stellenanzeige"]
+        "icon": "stelle.webp",
+        "conflicts": [
+          "Stellenanzeige"
+        ]
       },
       {
         "german": "Stellenanzeige",
@@ -18,7 +21,9 @@
         "english": "to apply (for a job)",
         "grammar": "",
         "icon": "sich_bewerben.webp",
-        "conflicts": ["Bewerbung"]
+        "conflicts": [
+          "Bewerbung"
+        ]
       },
       {
         "german": "Bewerbung",
@@ -26,7 +31,9 @@
         "grammar": "f",
         "icon": "bewerbung.webp",
         "hard_icon": true,
-        "conflicts": ["Lebenslauf"]
+        "conflicts": [
+          "Lebenslauf"
+        ]
       },
       {
         "german": "Lebenslauf",
@@ -39,12 +46,15 @@
         "english": "job interview",
         "grammar": "n",
         "icon": "vorstellungsgespraech.webp",
-        "conflicts": ["Besprechung"]
+        "conflicts": [
+          "Besprechung"
+        ]
       },
       {
         "german": "einstellen",
         "english": "to hire / take on",
-        "grammar": ""
+        "grammar": "",
+        "icon": "einstellen.webp"
       },
       {
         "german": "ablehnen",
@@ -56,12 +66,17 @@
         "german": "Arbeitgeber",
         "english": "employer",
         "grammar": "m",
-        "conflicts": ["Arbeitnehmer", "Vorgesetzte"]
+        "icon": "arbeitgeber.webp",
+        "conflicts": [
+          "Arbeitnehmer",
+          "Vorgesetzte"
+        ]
       },
       {
         "german": "Arbeitnehmer",
         "english": "employee",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "arbeitnehmer.webp"
       }
     ],
     "Arbeitsvertrag": [
@@ -76,7 +91,10 @@
         "english": "salary",
         "grammar": "n",
         "icon": "gehalt.webp",
-        "conflicts": ["Lohn", "Gehaltserhöhung"]
+        "conflicts": [
+          "Lohn",
+          "Gehaltserhöhung"
+        ]
       },
       {
         "german": "Probezeit",
@@ -90,7 +108,9 @@
         "english": "to resign / give notice",
         "grammar": "",
         "icon": "kuendigen.webp",
-        "conflicts": ["entlassen"]
+        "conflicts": [
+          "entlassen"
+        ]
       },
       {
         "german": "entlassen",
@@ -102,18 +122,24 @@
       {
         "german": "Gehaltserhöhung",
         "english": "pay rise",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "gehaltserhoehung.webp"
       },
       {
         "german": "Sozialversicherung",
         "english": "social insurance",
         "grammar": "f",
-        "conflicts": ["Krankenversicherung", "Rentenversicherung"]
+        "icon": "sozialversicherung.webp",
+        "conflicts": [
+          "Krankenversicherung",
+          "Rentenversicherung"
+        ]
       },
       {
         "german": "Lohn",
         "english": "wage",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "lohn.webp"
       },
       {
         "german": "Krankenversicherung",
@@ -121,12 +147,15 @@
         "grammar": "f",
         "icon": "krankenversicherung.webp",
         "hard_icon": true,
-        "conflicts": ["Rentenversicherung"]
+        "conflicts": [
+          "Rentenversicherung"
+        ]
       },
       {
         "german": "Rentenversicherung",
         "english": "pension insurance",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "rentenversicherung.webp"
       }
     ],
     "Arbeitsumfeld": [
@@ -142,14 +171,19 @@
         "english": "colleague (male)",
         "grammar": "m",
         "icon": "kollege.webp",
-        "conflicts": ["Zusammenarbeit"]
+        "conflicts": [
+          "Zusammenarbeit",
+          "Vorstellungsgespräch"
+        ]
       },
       {
         "german": "Besprechung",
         "english": "meeting",
         "grammar": "f",
         "icon": "besprechung.webp",
-        "conflicts": ["Konferenz"]
+        "conflicts": [
+          "Konferenz"
+        ]
       },
       {
         "german": "Aufgabe",
@@ -160,33 +194,41 @@
       {
         "german": "verantwortlich",
         "english": "responsible",
-        "grammar": ""
+        "grammar": "",
+        "icon": "verantwortlich.webp"
       },
       {
         "german": "Zusammenarbeit",
         "english": "cooperation / teamwork",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "zusammenarbeit.webp"
       },
       {
         "german": "Vorgesetzte",
         "english": "superior / manager",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "vorgesetzte.webp"
       },
       {
         "german": "Belegschaft",
         "english": "workforce / staff",
         "grammar": "f",
-        "conflicts": ["Arbeitnehmer"]
+        "icon": "belegschaft.webp",
+        "conflicts": [
+          "Arbeitnehmer"
+        ]
       },
       {
         "german": "Konferenz",
         "english": "conference",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "konferenz.webp"
       },
       {
         "german": "Betriebsrat",
         "english": "works council",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "betriebsrat.webp"
       }
     ],
     "Arbeitszeit": [
@@ -194,27 +236,38 @@
         "german": "Überstunde",
         "english": "overtime hour",
         "grammar": "f",
-        "conflicts": ["Arbeitszeit"]
+        "icon": "ueberstunde.webp",
+        "conflicts": [
+          "Arbeitszeit"
+        ]
       },
       {
         "german": "Schicht",
         "english": "shift",
         "grammar": "f",
-        "conflicts": ["Arbeitszeit"]
+        "icon": "schicht.webp",
+        "conflicts": [
+          "Arbeitszeit"
+        ]
       },
       {
         "german": "Feierabend",
         "english": "end of the working day",
         "grammar": "m",
-        "conflicts": ["Pause"]
+        "icon": "feierabend.webp",
+        "conflicts": [
+          "Pause"
+        ]
       },
       {
         "german": "Teilzeit",
         "english": "part-time",
         "grammar": "f",
         "icon": "teilzeit.webp",
-        "conflicts": ["Vollzeit"],
-        "hard_icon": true
+        "hard_icon": true,
+        "conflicts": [
+          "Vollzeit"
+        ]
       },
       {
         "german": "Vollzeit",
@@ -232,12 +285,14 @@
       {
         "german": "flexibel",
         "english": "flexible",
-        "grammar": ""
+        "grammar": "",
+        "icon": "flexibel.webp"
       },
       {
         "german": "Arbeitszeit",
         "english": "working hours",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "arbeitszeit.webp"
       },
       {
         "german": "Pause",
@@ -249,7 +304,10 @@
         "german": "Arbeitsverhältnis",
         "english": "employment relationship",
         "grammar": "n",
-        "conflicts": ["Vertrag"]
+        "icon": "arbeitsverhaeltnis.webp",
+        "conflicts": [
+          "Vertrag"
+        ]
       }
     ]
   }

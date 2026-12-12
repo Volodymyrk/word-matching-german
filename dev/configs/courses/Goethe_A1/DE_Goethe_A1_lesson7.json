@@ -5,14 +5,20 @@
         "english": "music",
         "grammar": "f",
         "german": "Musik",
-        "conflicts": ["Konzert"]
+        "icon": "musik.webp",
+        "conflicts": [
+          "Konzert",
+          "hören"
+        ]
       },
       {
         "english": "film / movie",
         "grammar": "m",
         "german": "Film",
         "icon": "film.webp",
-        "conflicts": ["Kino"]
+        "conflicts": [
+          "Kino"
+        ]
       },
       {
         "english": "cinema",
@@ -25,7 +31,9 @@
         "grammar": "n",
         "german": "Theater",
         "icon": "theater.webp",
-        "conflicts": ["Konzert"]
+        "conflicts": [
+          "Konzert"
+        ]
       },
       {
         "english": "concert",
@@ -36,30 +44,53 @@
       {
         "english": "party",
         "grammar": "f",
-        "german": "Party"
+        "german": "Party",
+        "icon": "party.webp"
       },
       {
         "english": "sport",
         "grammar": "m",
         "german": "Sport",
-        "conflicts": ["Fitness", "Fußball", "Tennis", "Schwimmen", "Laufen", "Turnen", "Basketball", "Volleyball"]
+        "icon": "sport.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Fitness",
+          "Fußball",
+          "Tennis",
+          "Schwimmen",
+          "Laufen",
+          "Turnen",
+          "Basketball",
+          "Volleyball"
+        ]
       },
       {
         "english": "game",
         "grammar": "n",
         "german": "Spiel",
-        "conflicts": ["spielen"]
+        "icon": "spiel.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "spielen"
+        ]
       },
       {
         "english": "hobby",
         "grammar": "n",
         "german": "Hobby",
-        "conflicts": ["Freizeit"]
+        "icon": "hobby.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Freizeit",
+          "Musik"
+        ]
       },
       {
         "english": "free time / leisure",
         "grammar": "f",
-        "german": "Freizeit"
+        "german": "Freizeit",
+        "icon": "freizeit.webp",
+        "hard_icon": true
       }
     ],
     "Sport": [
@@ -86,72 +117,93 @@
         "grammar": "n",
         "german": "Laufen",
         "icon": "laufen.webp",
-        "conflicts": ["spazieren"]
+        "conflicts": [
+          "spazieren"
+        ]
       },
       {
         "english": "gymnastics",
         "grammar": "n",
         "german": "Turnen",
-        "icon": "turnen.webp"
+        "icon": "turnen.webp",
+        "conflicts": [
+          "Fitness"
+        ]
       },
       {
         "english": "basketball",
         "grammar": "m",
         "german": "Basketball",
-        "conflicts": ["Volleyball"]
+        "icon": "basketball.webp",
+        "conflicts": [
+          "Volleyball"
+        ]
       },
       {
         "english": "volleyball",
         "grammar": "n",
-        "german": "Volleyball"
+        "german": "Volleyball",
+        "icon": "volleyball.webp"
       },
       {
         "english": "club / association",
         "grammar": "m",
-        "german": "Verein"
+        "german": "Verein",
+        "icon": "verein.webp",
+        "hard_icon": true
       },
       {
         "english": "to train",
         "grammar": "",
         "german": "trainieren",
-        "conflicts": ["Fitness"]
+        "icon": "trainieren.webp",
+        "conflicts": [
+          "Fitness"
+        ]
       },
       {
         "english": "fitness",
         "grammar": "n",
-        "german": "Fitness"
+        "german": "Fitness",
+        "icon": "fitness.webp"
       }
     ],
     "Aktivitäten": [
       {
         "english": "to play",
         "grammar": "",
-        "german": "spielen"
+        "german": "spielen",
+        "icon": "spielen.webp"
       },
       {
         "english": "to listen",
         "grammar": "",
-        "german": "hören"
+        "german": "hören",
+        "icon": "hoeren.webp"
       },
       {
         "english": "to see / watch",
         "grammar": "",
-        "german": "sehen"
+        "german": "sehen",
+        "icon": "sehen.webp"
       },
       {
         "english": "to meet",
         "grammar": "",
-        "german": "treffen"
+        "german": "treffen",
+        "icon": "treffen.webp"
       },
       {
         "english": "to travel",
         "grammar": "",
-        "german": "reisen"
+        "german": "reisen",
+        "icon": "reisen.webp"
       },
       {
         "english": "to go for a walk",
         "grammar": "",
-        "german": "spazieren"
+        "german": "spazieren",
+        "icon": "spazieren.webp"
       },
       {
         "english": "to dance",
@@ -162,7 +214,11 @@
       {
         "english": "to sing",
         "grammar": "",
-        "german": "singen"
+        "german": "singen",
+        "icon": "singen.webp",
+        "conflicts": [
+          "Konzert"
+        ]
       },
       {
         "english": "to paint",

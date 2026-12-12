@@ -4,161 +4,250 @@
       {
         "english": "grammar",
         "grammar": "f",
-        "german": "Grammatik"
+        "german": "Grammatik",
+        "icon": "grammatik.webp",
+        "hard_icon": true
       },
       {
         "english": "word",
         "grammar": "n",
-        "german": "Wort"
+        "german": "Wort",
+        "icon": "wort.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Satz"
+        ]
       },
       {
         "english": "sentence",
         "grammar": "m",
         "german": "Satz",
-        "conflicts": ["Text"]
+        "icon": "satz.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Text"
+        ]
       },
       {
         "english": "text",
         "grammar": "m",
-        "german": "Text"
+        "german": "Text",
+        "icon": "text.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Zeitschrift"
+        ]
       },
       {
         "english": "to translate",
         "grammar": "",
-        "german": "übersetzen"
+        "german": "übersetzen",
+        "icon": "uebersetzen.webp"
       },
       {
         "english": "to repeat",
         "grammar": "",
-        "german": "wiederholen"
+        "german": "wiederholen",
+        "icon": "wiederholen.webp",
+        "hard_icon": true
       },
       {
         "english": "to practise",
         "grammar": "",
         "german": "üben",
-        "conflicts": ["wiederholen"]
+        "icon": "ueben.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "wiederholen"
+        ]
       },
       {
         "english": "to explain",
         "grammar": "",
-        "german": "erklären"
+        "german": "erklären",
+        "icon": "erklaeren.webp",
+        "hard_icon": true
       },
       {
         "english": "to correct",
         "grammar": "",
         "german": "korrigieren",
-        "conflicts": ["Fehler"]
+        "icon": "korrigieren.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Fehler"
+        ]
       },
       {
         "english": "mistake / error",
         "grammar": "m",
-        "german": "Fehler"
+        "german": "Fehler",
+        "icon": "fehler.webp",
+        "hard_icon": true
       }
     ],
     "Medien und Technologie": [
       {
         "english": "radio",
         "grammar": "n",
-        "german": "Radio"
+        "german": "Radio",
+        "icon": "radio.webp",
+        "conflicts": [
+          "Sendung"
+        ]
       },
       {
         "english": "smartphone",
         "grammar": "n",
-        "german": "Smartphone"
+        "german": "Smartphone",
+        "icon": "smartphone.webp"
       },
       {
         "english": "internet",
         "grammar": "n",
-        "german": "Internet"
+        "german": "Internet",
+        "icon": "internet.webp",
+        "hard_icon": true
       },
       {
         "english": "website",
         "grammar": "f",
         "german": "Website",
-        "conflicts": ["Internet"]
+        "icon": "website.webp",
+        "conflicts": [
+          "Internet"
+        ]
       },
       {
         "english": "app",
         "grammar": "f",
         "german": "App",
-        "conflicts": ["Smartphone"]
+        "icon": "app.webp",
+        "conflicts": [
+          "Smartphone"
+        ]
       },
       {
         "english": "photo",
         "grammar": "n",
-        "german": "Foto"
+        "german": "Foto",
+        "icon": "foto.webp"
       },
       {
         "english": "video",
         "grammar": "n",
-        "german": "Video"
+        "german": "Video",
+        "icon": "video.webp",
+        "conflicts": [
+          "Sendung"
+        ]
       },
       {
         "english": "magazine",
         "grammar": "f",
-        "german": "Zeitschrift"
+        "german": "Zeitschrift",
+        "icon": "zeitschrift.webp"
       },
       {
         "english": "library",
         "grammar": "f",
-        "german": "Bibliothek"
+        "german": "Bibliothek",
+        "icon": "bibliothek.webp"
       },
       {
         "english": "programme / show",
         "grammar": "f",
-        "german": "Sendung"
+        "german": "Sendung",
+        "icon": "sendung.webp",
+        "hard_icon": true
       }
     ],
     "Fragewörter": [
       {
         "english": "who",
         "grammar": "",
-        "german": "wer"
+        "german": "wer",
+        "icon": "wer.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "was"
+        ]
       },
       {
         "english": "what",
         "grammar": "",
-        "german": "was"
+        "german": "was",
+        "icon": "was.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "welche"
+        ]
       },
       {
         "english": "where",
         "grammar": "",
-        "german": "wo"
+        "german": "wo",
+        "icon": "wo.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "woher",
+          "wohin"
+        ]
       },
       {
         "english": "when",
         "grammar": "",
-        "german": "wann"
+        "german": "wann",
+        "icon": "wann.webp",
+        "hard_icon": true
       },
       {
         "english": "why",
         "grammar": "",
-        "german": "warum"
+        "german": "warum",
+        "icon": "warum.webp",
+        "hard_icon": true
       },
       {
         "english": "how",
         "grammar": "",
-        "german": "wie"
+        "german": "wie",
+        "icon": "wie.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "wie viel"
+        ]
       },
       {
         "english": "which",
         "grammar": "",
-        "german": "welche"
+        "german": "welche",
+        "icon": "welche.webp",
+        "hard_icon": true
       },
       {
         "english": "how much / how many",
         "grammar": "",
-        "german": "wie viel"
+        "german": "wie viel",
+        "icon": "wie_viel.webp",
+        "hard_icon": true
       },
       {
         "english": "where from",
         "grammar": "",
-        "german": "woher"
+        "german": "woher",
+        "icon": "woher.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "wohin"
+        ]
       },
       {
         "english": "where to",
         "grammar": "",
-        "german": "wohin"
+        "german": "wohin",
+        "icon": "wohin.webp",
+        "hard_icon": true
       }
     ]
   }

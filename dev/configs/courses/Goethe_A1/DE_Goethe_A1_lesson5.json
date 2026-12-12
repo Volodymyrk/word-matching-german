@@ -4,107 +4,133 @@
       {
         "english": "shirt",
         "grammar": "n",
-        "german": "Hemd"
+        "german": "Hemd",
+        "icon": "hemd.webp"
       },
       {
         "english": "trousers",
         "grammar": "f",
-        "german": "Hose"
+        "german": "Hose",
+        "icon": "hose.webp"
       },
       {
         "english": "dress",
         "grammar": "n",
         "german": "Kleid",
-        "conflicts": ["Rock"]
+        "icon": "kleid.webp",
+        "conflicts": [
+          "Rock"
+        ]
       },
       {
         "english": "skirt",
         "grammar": "m",
-        "german": "Rock"
+        "german": "Rock",
+        "icon": "rock.webp"
       },
       {
         "english": "jacket",
         "grammar": "f",
-        "german": "Jacke"
+        "german": "Jacke",
+        "icon": "jacke.webp"
       },
       {
         "english": "coat",
         "grammar": "m",
         "german": "Mantel",
-        "conflicts": ["Jacke"]
+        "icon": "mantel.webp",
+        "conflicts": [
+          "Jacke"
+        ]
       },
       {
         "english": "shoe",
         "grammar": "m",
         "german": "Schuh",
-        "conflicts": ["Stiefel"]
+        "icon": "schuh.webp",
+        "conflicts": [
+          "Stiefel"
+        ]
       },
       {
         "english": "boot",
         "grammar": "m",
-        "german": "Stiefel"
+        "german": "Stiefel",
+        "icon": "stiefel.webp"
       },
       {
         "english": "sock",
         "grammar": "f",
-        "german": "Socke"
+        "german": "Socke",
+        "icon": "socke.webp"
       },
       {
         "english": "hat",
         "grammar": "m",
-        "german": "Hut"
+        "german": "Hut",
+        "icon": "hut.webp"
       }
     ],
     "Farben": [
       {
         "english": "red",
         "grammar": "",
-        "german": "rot"
+        "german": "rot",
+        "icon": "rot.webp"
       },
       {
         "english": "blue",
         "grammar": "",
-        "german": "blau"
+        "german": "blau",
+        "icon": "blau.webp"
       },
       {
         "english": "green",
         "grammar": "",
-        "german": "grün"
+        "german": "grün",
+        "icon": "gruen.webp"
       },
       {
         "english": "yellow",
         "grammar": "",
-        "german": "gelb"
+        "german": "gelb",
+        "icon": "gelb.webp"
       },
       {
         "english": "black",
         "grammar": "",
-        "german": "schwarz"
+        "german": "schwarz",
+        "icon": "schwarz.webp"
       },
       {
         "english": "white",
         "grammar": "",
-        "german": "weiß"
+        "german": "weiß",
+        "icon": "weiss.webp"
       },
       {
         "english": "grey",
         "grammar": "",
-        "german": "grau"
+        "german": "grau",
+        "icon": "grau.webp"
       },
       {
         "english": "brown",
         "grammar": "",
-        "german": "braun"
+        "german": "braun",
+        "icon": "braun.webp"
       },
       {
         "english": "orange",
         "grammar": "",
-        "german": "orange"
+        "german": "orange",
+        "icon": "orange.webp"
       },
       {
         "english": "pink",
         "grammar": "",
-        "german": "rosa"
+        "german": "rosa",
+        "icon": "rosa.webp"
       }
     ],
     "Einkaufen": [
@@ -112,54 +138,73 @@
         "english": "shop / store",
         "grammar": "n",
         "german": "Geschäft",
-        "conflicts": ["Laden"]
+        "icon": "geschaeft.webp",
+        "conflicts": [
+          "Laden"
+        ]
       },
       {
         "english": "store / shop",
         "grammar": "m",
-        "german": "Laden"
+        "german": "Laden",
+        "icon": "laden.webp"
       },
       {
         "english": "market",
         "grammar": "m",
-        "german": "Markt"
+        "german": "Markt",
+        "icon": "markt.webp"
       },
       {
         "english": "size",
         "grammar": "f",
-        "german": "Größe"
+        "german": "Größe",
+        "icon": "groesse.webp"
       },
       {
         "english": "price",
         "grammar": "",
         "german": "Preis",
-        "conflicts": ["kosten"]
+        "icon": "preis.webp",
+        "conflicts": [
+          "kosten"
+        ]
       },
       {
         "english": "money",
         "grammar": "n",
-        "german": "Geld"
+        "german": "Geld",
+        "icon": "geld.webp"
       },
       {
         "english": "to buy",
         "grammar": "",
         "german": "kaufen",
-        "conflicts": ["bezahlen", "verkaufen"]
+        "icon": "kaufen.webp",
+        "conflicts": [
+          "bezahlen",
+          "verkaufen"
+        ]
       },
       {
         "english": "to sell",
         "grammar": "",
-        "german": "verkaufen"
+        "german": "verkaufen",
+        "icon": "verkaufen.webp",
+        "hard_icon": true
       },
       {
         "english": "to cost",
         "grammar": "",
-        "german": "kosten"
+        "german": "kosten",
+        "icon": "kosten.webp",
+        "hard_icon": true
       },
       {
         "english": "to pay for",
         "grammar": "",
-        "german": "bezahlen"
+        "german": "bezahlen",
+        "icon": "bezahlen.webp"
       }
     ]
   }

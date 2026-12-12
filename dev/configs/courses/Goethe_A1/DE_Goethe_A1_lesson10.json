@@ -4,166 +4,248 @@
       {
         "english": "Monday",
         "grammar": "",
-        "german": "Montag"
+        "german": "Montag",
+        "icon": "montag.webp",
+        "conflicts": [
+          "Nacht"
+        ]
       },
       {
         "english": "Tuesday",
         "grammar": "",
-        "german": "Dienstag"
+        "german": "Dienstag",
+        "icon": "dienstag.webp"
       },
       {
         "english": "Wednesday",
         "grammar": "",
-        "german": "Mittwoch"
+        "german": "Mittwoch",
+        "icon": "mittwoch.webp"
       },
       {
         "english": "Thursday",
         "grammar": "",
-        "german": "Donnerstag"
+        "german": "Donnerstag",
+        "icon": "donnerstag.webp"
       },
       {
         "english": "Friday",
         "grammar": "",
-        "german": "Freitag"
+        "german": "Freitag",
+        "icon": "freitag.webp"
       },
       {
         "english": "Saturday",
         "grammar": "",
-        "german": "Samstag"
+        "german": "Samstag",
+        "icon": "samstag.webp"
       },
       {
         "english": "Sunday",
         "grammar": "",
-        "german": "Sonntag"
+        "german": "Sonntag",
+        "icon": "sonntag.webp"
       },
       {
         "english": "weekday",
         "grammar": "m",
-        "german": "Werktag"
+        "german": "Werktag",
+        "icon": "werktag.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Wochenende"
+        ]
       },
       {
         "english": "weekend",
         "grammar": "n",
-        "german": "Wochenende"
+        "german": "Wochenende",
+        "icon": "wochenende.webp"
       },
       {
         "english": "daily",
         "grammar": "",
-        "german": "täglich"
+        "german": "täglich",
+        "icon": "taeglich.webp",
+        "hard_icon": true
       }
     ],
     "Monate": [
       {
         "english": "January",
         "grammar": "",
-        "german": "Januar"
+        "german": "Januar",
+        "icon": "januar.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Winter"
+        ]
       },
       {
         "english": "February",
         "grammar": "",
-        "german": "Februar"
+        "german": "Februar",
+        "icon": "februar.webp",
+        "hard_icon": true
       },
       {
         "english": "March",
         "grammar": "",
-        "german": "März"
+        "german": "März",
+        "icon": "maerz.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Frühling"
+        ]
       },
       {
         "english": "April",
         "grammar": "",
-        "german": "April"
+        "german": "April",
+        "icon": "april.webp",
+        "hard_icon": true
       },
       {
         "english": "May",
         "grammar": "",
-        "german": "Mai"
+        "german": "Mai",
+        "icon": "mai.webp",
+        "hard_icon": true
       },
       {
         "english": "June",
         "grammar": "",
-        "german": "Juni"
+        "german": "Juni",
+        "icon": "juni.webp",
+        "hard_icon": true
       },
       {
         "english": "July",
         "grammar": "",
-        "german": "Juli"
+        "german": "Juli",
+        "icon": "juli.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Sommer"
+        ]
       },
       {
         "english": "August",
         "grammar": "",
-        "german": "August"
+        "german": "August",
+        "icon": "august.webp",
+        "hard_icon": true
       },
       {
         "english": "September",
         "grammar": "",
-        "german": "September"
+        "german": "September",
+        "icon": "september.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Herbst"
+        ]
       },
       {
         "english": "October",
         "grammar": "",
-        "german": "Oktober"
+        "german": "Oktober",
+        "icon": "oktober.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Herbst"
+        ]
       },
       {
         "english": "November",
         "grammar": "",
-        "german": "November"
+        "german": "November",
+        "icon": "november.webp",
+        "hard_icon": true
       },
       {
         "english": "December",
         "grammar": "",
-        "german": "Dezember"
+        "german": "Dezember",
+        "icon": "dezember.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Winter"
+        ]
       }
     ],
     "Jahreszeiten und Uhrzeit": [
       {
         "english": "spring",
         "grammar": "m",
-        "german": "Frühling"
+        "german": "Frühling",
+        "icon": "fruehling.webp"
       },
       {
         "english": "summer",
         "grammar": "m",
-        "german": "Sommer"
+        "german": "Sommer",
+        "icon": "sommer.webp"
       },
       {
         "english": "autumn",
         "grammar": "m",
-        "german": "Herbst"
+        "german": "Herbst",
+        "icon": "herbst.webp"
       },
       {
         "english": "winter",
         "grammar": "m",
-        "german": "Winter"
+        "german": "Winter",
+        "icon": "winter.webp"
       },
       {
         "english": "clock / watch",
         "grammar": "f",
-        "german": "Uhr"
+        "german": "Uhr",
+        "icon": "uhr.webp",
+        "conflicts": [
+          "Minute"
+        ]
       },
       {
         "english": "hour",
         "grammar": "f",
-        "german": "Stunde"
+        "german": "Stunde",
+        "icon": "stunde.webp",
+        "hard_icon": true
       },
       {
         "english": "minute",
         "grammar": "f",
-        "german": "Minute"
+        "german": "Minute",
+        "icon": "minute.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Sekunde",
+          "Stunde"
+        ]
       },
       {
         "english": "second",
         "grammar": "f",
-        "german": "Sekunde"
+        "german": "Sekunde",
+        "icon": "sekunde.webp",
+        "hard_icon": true
       },
       {
         "english": "early",
         "grammar": "",
-        "german": "früh"
+        "german": "früh",
+        "icon": "frueh.webp",
+        "hard_icon": true
       },
       {
         "english": "late",
         "grammar": "",
-        "german": "spät"
+        "german": "spät",
+        "icon": "spaet.webp",
+        "hard_icon": true
       }
     ],
     "Tageszeiten": [
@@ -171,105 +253,163 @@
         "english": "morning",
         "grammar": "m",
         "german": "Morgen",
-        "conflicts": ["morgen", "Vormittag"]
+        "icon": "morgen_morning.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Vormittag",
+          "früh"
+        ]
       },
       {
         "english": "late morning",
         "grammar": "m",
-        "german": "Vormittag"
+        "german": "Vormittag",
+        "icon": "vormittag.webp",
+        "hard_icon": true
       },
       {
         "english": "midday / noon",
         "grammar": "m",
         "german": "Mittag",
-        "conflicts": ["Vormittag"]
+        "icon": "mittag.webp",
+        "conflicts": [
+          "Vormittag"
+        ]
       },
       {
         "english": "afternoon",
         "grammar": "m",
-        "german": "Nachmittag"
+        "german": "Nachmittag",
+        "icon": "nachmittag.webp",
+        "hard_icon": true
       },
       {
         "english": "evening",
         "grammar": "m",
-        "german": "Abend"
+        "german": "Abend",
+        "icon": "abend.webp"
       },
       {
         "english": "night",
         "grammar": "f",
-        "german": "Nacht"
+        "german": "Nacht",
+        "icon": "nacht.webp"
       },
       {
         "english": "week",
         "grammar": "f",
-        "german": "Woche"
+        "german": "Woche",
+        "icon": "woche.webp",
+        "hard_icon": true
       },
       {
         "english": "month",
         "grammar": "m",
-        "german": "Monat"
+        "german": "Monat",
+        "icon": "monat.webp",
+        "hard_icon": true
       },
       {
         "english": "year",
         "grammar": "n",
-        "german": "Jahr"
+        "german": "Jahr",
+        "icon": "jahr.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Monat"
+        ]
       },
       {
         "english": "date",
         "grammar": "n",
-        "german": "Datum"
+        "german": "Datum",
+        "icon": "datum.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "heute"
+        ]
       }
     ],
     "Zeitangaben": [
       {
         "english": "now",
         "grammar": "",
-        "german": "jetzt"
+        "german": "jetzt",
+        "icon": "jetzt.webp",
+        "hard_icon": true
       },
       {
         "english": "today",
         "grammar": "",
-        "german": "heute"
+        "german": "heute",
+        "icon": "heute.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "morgen"
+        ]
       },
       {
         "english": "tomorrow",
         "grammar": "",
-        "german": "morgen"
+        "german": "morgen",
+        "icon": "morgen_tomorrow.webp",
+        "hard_icon": true
       },
       {
         "english": "yesterday",
         "grammar": "",
-        "german": "gestern"
+        "german": "gestern",
+        "icon": "gestern.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "heute",
+          "morgen"
+        ]
       },
       {
         "english": "always",
         "grammar": "",
-        "german": "immer"
+        "german": "immer",
+        "icon": "immer.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "oft"
+        ]
       },
       {
         "english": "sometimes",
         "grammar": "",
-        "german": "manchmal"
+        "german": "manchmal",
+        "icon": "manchmal.webp",
+        "hard_icon": true
       },
       {
         "english": "never",
         "grammar": "",
-        "german": "nie"
+        "german": "nie",
+        "icon": "nie.webp",
+        "hard_icon": true
       },
       {
         "english": "often",
         "grammar": "",
-        "german": "oft"
+        "german": "oft",
+        "icon": "oft.webp",
+        "hard_icon": true
       },
       {
         "english": "already",
         "grammar": "",
-        "german": "schon"
+        "german": "schon",
+        "icon": "schon.webp",
+        "hard_icon": true
       },
       {
         "english": "still / yet",
         "grammar": "",
-        "german": "noch"
+        "german": "noch",
+        "icon": "noch.webp",
+        "hard_icon": true
       }
     ]
   }

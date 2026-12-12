@@ -4,55 +4,77 @@
       {
         "english": "to get up",
         "grammar": "",
-        "german": "aufstehen"
+        "german": "aufstehen",
+        "icon": "aufstehen.webp",
+        "conflicts": [
+          "stehen"
+        ]
       },
       {
         "english": "to sleep",
         "grammar": "",
         "german": "schlafen",
-        "conflicts": ["einschlafen"]
+        "icon": "schlafen.webp",
+        "conflicts": [
+          "einschlafen",
+          "liegen"
+        ]
       },
       {
         "english": "to shower",
         "grammar": "",
         "german": "duschen",
-        "conflicts": ["waschen"]
+        "icon": "duschen.webp",
+        "conflicts": [
+          "waschen"
+        ]
       },
       {
         "english": "to get dressed",
         "grammar": "",
-        "german": "anziehen"
+        "german": "anziehen",
+        "icon": "anziehen.webp"
       },
       {
         "english": "to have breakfast",
         "grammar": "",
-        "german": "frühstücken"
+        "german": "frühstücken",
+        "icon": "fruehstuecken.webp"
       },
       {
         "english": "to go shopping",
         "grammar": "",
-        "german": "einkaufen"
+        "german": "einkaufen",
+        "icon": "einkaufen.webp"
       },
       {
         "english": "to tidy up",
         "grammar": "",
         "german": "aufräumen",
-        "conflicts": ["putzen"]
+        "icon": "aufraeumen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "putzen"
+        ]
       },
       {
         "english": "to clean",
         "grammar": "",
-        "german": "putzen"
+        "german": "putzen",
+        "icon": "putzen.webp"
       },
       {
         "english": "to wash",
         "grammar": "",
-        "german": "waschen"
+        "german": "waschen",
+        "icon": "waschen.webp"
       },
       {
         "english": "to fall asleep",
         "grammar": "",
-        "german": "einschlafen"
+        "german": "einschlafen",
+        "icon": "einschlafen.webp",
+        "hard_icon": true
       }
     ],
     "Kommunikation": [
@@ -60,108 +82,154 @@
         "english": "to say",
         "grammar": "",
         "german": "sagen",
-        "conflicts": ["reden"]
+        "icon": "sagen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "reden"
+        ]
       },
       {
         "english": "to tell / narrate",
         "grammar": "",
-        "german": "erzählen"
+        "german": "erzählen",
+        "icon": "erzaehlen.webp",
+        "hard_icon": true
       },
       {
         "english": "to talk",
         "grammar": "",
         "german": "reden",
-        "conflicts": ["erzählen"]
+        "icon": "reden.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "erzählen"
+        ]
       },
       {
         "english": "to call out",
         "grammar": "",
         "german": "rufen",
-        "conflicts": ["anrufen"]
+        "icon": "rufen.webp",
+        "conflicts": [
+          "anrufen"
+        ]
       },
       {
         "english": "to call (phone)",
         "grammar": "",
-        "german": "anrufen"
+        "german": "anrufen",
+        "icon": "anrufen.webp"
       },
       {
         "english": "to send",
         "grammar": "",
-        "german": "schicken"
+        "german": "schicken",
+        "icon": "schicken.webp"
       },
       {
         "english": "conversation",
         "grammar": "n",
         "german": "Gespräch",
-        "conflicts": ["reden"]
+        "icon": "gespraech.webp",
+        "conflicts": [
+          "reden"
+        ]
       },
       {
         "english": "message",
         "grammar": "f",
-        "german": "Nachricht"
+        "german": "Nachricht",
+        "icon": "nachricht.webp"
       },
       {
         "english": "letter",
         "grammar": "m",
-        "german": "Brief"
+        "german": "Brief",
+        "icon": "brief.webp",
+        "conflicts": [
+          "schicken"
+        ]
       },
       {
         "english": "email",
         "grammar": "f",
-        "german": "E-Mail"
+        "german": "E-Mail",
+        "icon": "e-mail.webp",
+        "conflicts": [
+          "Nachricht"
+        ]
       }
     ],
     "Alltägliche Verben": [
       {
         "english": "to go",
         "grammar": "",
-        "german": "gehen"
+        "german": "gehen",
+        "icon": "gehen.webp"
       },
       {
         "english": "to drive / go (by vehicle)",
         "grammar": "",
-        "german": "fahren"
+        "german": "fahren",
+        "icon": "fahren.webp"
       },
       {
         "english": "to take",
         "grammar": "",
-        "german": "nehmen"
+        "german": "nehmen",
+        "icon": "nehmen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "holen"
+        ]
       },
       {
         "english": "to bring",
         "grammar": "",
-        "german": "bringen"
+        "german": "bringen",
+        "icon": "bringen.webp",
+        "hard_icon": true
       },
       {
         "english": "to fetch / get",
         "grammar": "",
         "german": "holen",
-        "conflicts": ["bringen"]
+        "icon": "holen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "bringen"
+        ]
       },
       {
         "english": "to stand",
         "grammar": "",
-        "german": "stehen"
+        "german": "stehen",
+        "icon": "stehen.webp",
+        "hard_icon": true
       },
       {
         "english": "to sit",
         "grammar": "",
-        "german": "sitzen"
+        "german": "sitzen",
+        "icon": "sitzen.webp"
       },
       {
         "english": "to lie (down)",
         "grammar": "",
-        "german": "liegen"
+        "german": "liegen",
+        "icon": "liegen.webp"
       },
       {
         "english": "to wait",
         "grammar": "",
-        "german": "warten"
+        "german": "warten",
+        "icon": "warten.webp"
       },
       {
         "english": "to look for",
         "grammar": "",
-        "german": "suchen"
+        "german": "suchen",
+        "icon": "suchen.webp"
       }
     ]
   }

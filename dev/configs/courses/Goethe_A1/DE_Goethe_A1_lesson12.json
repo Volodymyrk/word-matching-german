@@ -4,56 +4,83 @@
       {
         "english": "weather",
         "grammar": "n",
-        "german": "Wetter"
+        "german": "Wetter",
+        "icon": "wetter.webp",
+        "hard_icon": true
       },
       {
         "english": "sun",
         "grammar": "f",
         "german": "Sonne",
-        "conflicts": ["sonnig"]
+        "icon": "sonne.webp",
+        "conflicts": [
+          "sonnig"
+        ]
       },
       {
         "english": "rain",
         "grammar": "m",
         "german": "Regen",
-        "conflicts": ["regnen"]
+        "icon": "regen.webp",
+        "conflicts": [
+          "regnen"
+        ]
       },
       {
         "english": "snow",
         "grammar": "m",
         "german": "Schnee",
-        "conflicts": ["schneien"]
+        "icon": "schnee.webp",
+        "conflicts": [
+          "schneien"
+        ]
       },
       {
         "english": "wind",
         "grammar": "m",
-        "german": "Wind"
+        "german": "Wind",
+        "icon": "wind.webp"
       },
       {
         "english": "cloud",
         "grammar": "f",
         "german": "Wolke",
-        "conflicts": ["bewölkt"]
+        "icon": "wolke.webp",
+        "conflicts": [
+          "bewölkt"
+        ]
       },
       {
         "english": "fog / mist",
         "grammar": "m",
-        "german": "Nebel"
+        "german": "Nebel",
+        "icon": "nebel.webp"
       },
       {
         "english": "thunderstorm",
         "grammar": "n",
-        "german": "Gewitter"
+        "german": "Gewitter",
+        "icon": "gewitter.webp",
+        "conflicts": [
+          "regnen"
+        ]
       },
       {
         "english": "temperature",
         "grammar": "f",
-        "german": "Temperatur"
+        "german": "Temperatur",
+        "icon": "temperatur.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Grad"
+        ]
       },
       {
         "english": "degree",
         "grammar": "m",
-        "german": "Grad"
+        "german": "Grad",
+        "icon": "grad.webp",
+        "hard_icon": true
       }
     ],
     "Wetterbeschreibungen": [
@@ -61,107 +88,140 @@
         "english": "warm",
         "grammar": "",
         "german": "warm",
-        "conflicts": ["heiß"]
+        "icon": "warm.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "heiß"
+        ]
       },
       {
         "english": "cold",
         "grammar": "",
         "german": "kalt",
-        "conflicts": ["kühl"]
+        "icon": "kalt.webp",
+        "conflicts": [
+          "kühl"
+        ]
       },
       {
         "english": "hot",
         "grammar": "",
-        "german": "heiß"
+        "german": "heiß",
+        "icon": "heiss.webp"
       },
       {
         "english": "cool",
         "grammar": "",
-        "german": "kühl"
+        "german": "kühl",
+        "icon": "kuehl.webp",
+        "hard_icon": true
       },
       {
         "english": "wet",
         "grammar": "",
-        "german": "nass"
+        "german": "nass",
+        "icon": "nass.webp",
+        "conflicts": [
+          "trocken"
+        ]
       },
       {
         "english": "dry",
         "grammar": "",
-        "german": "trocken"
+        "german": "trocken",
+        "icon": "trocken.webp"
       },
       {
         "english": "sunny",
         "grammar": "",
-        "german": "sonnig"
+        "german": "sonnig",
+        "icon": "sonnig.webp"
       },
       {
         "english": "cloudy",
         "grammar": "",
-        "german": "bewölkt"
+        "german": "bewölkt",
+        "icon": "bewoelkt.webp"
       },
       {
         "english": "to rain",
         "grammar": "",
-        "german": "regnen"
+        "german": "regnen",
+        "icon": "regnen.webp"
       },
       {
         "english": "to snow",
         "grammar": "",
-        "german": "schneien"
+        "german": "schneien",
+        "icon": "schneien.webp"
       }
     ],
     "Natur": [
       {
         "english": "mountain",
         "grammar": "m",
-        "german": "Berg"
+        "german": "Berg",
+        "icon": "berg.webp"
       },
       {
         "english": "lake",
         "grammar": "m",
         "german": "See",
-        "conflicts": ["Meer"]
+        "icon": "see.webp",
+        "conflicts": [
+          "Meer"
+        ]
       },
       {
         "english": "river",
         "grammar": "m",
-        "german": "Fluss"
+        "german": "Fluss",
+        "icon": "fluss.webp"
       },
       {
         "english": "sea",
         "grammar": "n",
-        "german": "Meer"
+        "german": "Meer",
+        "icon": "meer.webp"
       },
       {
         "english": "forest",
         "grammar": "m",
         "german": "Wald",
-        "conflicts": ["Baum"]
+        "icon": "wald.webp",
+        "conflicts": [
+          "Baum"
+        ]
       },
       {
         "english": "field",
         "grammar": "n",
-        "german": "Feld"
+        "german": "Feld",
+        "icon": "feld.webp"
       },
       {
         "english": "park",
         "grammar": "m",
-        "german": "Park"
+        "german": "Park",
+        "icon": "park.webp"
       },
       {
         "english": "flower",
         "grammar": "f",
-        "german": "Blume"
+        "german": "Blume",
+        "icon": "blume.webp"
       },
       {
         "english": "tree",
         "grammar": "m",
-        "german": "Baum"
+        "german": "Baum",
+        "icon": "baum.webp"
       },
       {
         "english": "animal",
         "grammar": "n",
-        "german": "Tier"
+        "german": "Tier",
+        "icon": "tier.webp"
       }
     ]
   }

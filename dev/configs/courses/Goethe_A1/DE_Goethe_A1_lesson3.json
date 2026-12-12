@@ -5,212 +5,281 @@
         "english": "apartment",
         "grammar": "f",
         "german": "Wohnung",
-        "conflicts": ["Haus"]
+        "icon": "wohnung.webp",
+        "conflicts": [
+          "Haus"
+        ]
       },
       {
         "english": "house",
         "grammar": "n",
-        "german": "Haus"
+        "german": "Haus",
+        "icon": "haus.webp"
       },
       {
         "english": "room",
         "grammar": "n",
         "german": "Zimmer",
-        "conflicts": ["Wohnzimmer", "Schlafzimmer", "Badezimmer"]
+        "icon": "zimmer.webp",
+        "conflicts": [
+          "Wohnzimmer",
+          "Schlafzimmer",
+          "Badezimmer",
+          "Tür"
+        ]
       },
       {
         "english": "bedroom",
         "grammar": "n",
-        "german": "Schlafzimmer"
+        "german": "Schlafzimmer",
+        "icon": "schlafzimmer.webp",
+        "conflicts": [
+          "Bett"
+        ]
       },
       {
         "english": "living room",
         "grammar": "n",
-        "german": "Wohnzimmer"
+        "german": "Wohnzimmer",
+        "icon": "wohnzimmer.webp",
+        "conflicts": [
+          "Sofa"
+        ]
       },
       {
         "english": "kitchen",
         "grammar": "f",
-        "german": "Küche"
+        "german": "Küche",
+        "icon": "kueche.webp"
       },
       {
         "english": "bathroom",
         "grammar": "n",
-        "german": "Badezimmer"
+        "german": "Badezimmer",
+        "icon": "badezimmer.webp"
       },
       {
         "english": "hallway",
         "grammar": "m",
-        "german": "Flur"
+        "german": "Flur",
+        "icon": "flur.webp"
       },
       {
         "english": "balcony",
         "grammar": "m",
-        "german": "Balkon"
+        "german": "Balkon",
+        "icon": "balkon.webp"
       },
       {
         "english": "basement",
         "grammar": "m",
-        "german": "Keller"
+        "german": "Keller",
+        "icon": "keller.webp"
       }
     ],
     "Möbel": [
       {
         "english": "bed",
         "grammar": "n",
-        "german": "Bett"
+        "german": "Bett",
+        "icon": "bett.webp"
       },
       {
         "english": "table",
         "grammar": "m",
-        "german": "Tisch"
+        "german": "Tisch",
+        "icon": "tisch.webp"
       },
       {
         "english": "chair",
         "grammar": "m",
-        "german": "Stuhl"
+        "german": "Stuhl",
+        "icon": "stuhl.webp"
       },
       {
         "english": "sofa",
         "grammar": "n",
-        "german": "Sofa"
+        "german": "Sofa",
+        "icon": "sofa.webp"
       },
       {
         "english": "wardrobe",
         "grammar": "m",
         "german": "Schrank",
-        "conflicts": ["Regal"]
+        "icon": "schrank.webp",
+        "conflicts": [
+          "Regal"
+        ]
       },
       {
         "english": "shelf",
         "grammar": "n",
-        "german": "Regal"
+        "german": "Regal",
+        "icon": "regal.webp"
       },
       {
         "english": "lamp",
         "grammar": "f",
-        "german": "Lampe"
+        "german": "Lampe",
+        "icon": "lampe.webp"
       },
       {
         "english": "mirror",
         "grammar": "m",
-        "german": "Spiegel"
+        "german": "Spiegel",
+        "icon": "spiegel.webp"
       },
       {
         "english": "window",
         "grammar": "n",
-        "german": "Fenster"
+        "german": "Fenster",
+        "icon": "fenster.webp"
       },
       {
         "english": "door",
         "grammar": "f",
-        "german": "Tür"
+        "german": "Tür",
+        "icon": "tuer.webp"
       }
     ],
     "Haushalt": [
       {
         "english": "fridge",
         "grammar": "m",
-        "german": "Kühlschrank"
+        "german": "Kühlschrank",
+        "icon": "kuehlschrank.webp"
       },
       {
         "english": "stove",
         "grammar": "m",
-        "german": "Herd"
+        "german": "Herd",
+        "icon": "herd.webp"
       },
       {
         "english": "washing machine",
         "grammar": "f",
-        "german": "Waschmaschine"
+        "german": "Waschmaschine",
+        "icon": "waschmaschine.webp"
       },
       {
         "english": "television",
         "grammar": "m",
-        "german": "Fernseher"
+        "german": "Fernseher",
+        "icon": "fernseher.webp"
       },
       {
         "english": "phone",
         "grammar": "n",
-        "german": "Telefon"
+        "german": "Telefon",
+        "icon": "telefon.webp"
       },
       {
         "english": "computer",
         "grammar": "m",
-        "german": "Computer"
+        "german": "Computer",
+        "icon": "computer.webp"
       },
       {
         "english": "book",
         "grammar": "n",
-        "german": "Buch"
+        "german": "Buch",
+        "icon": "buch.webp"
       },
       {
         "english": "newspaper",
         "grammar": "f",
-        "german": "Zeitung"
+        "german": "Zeitung",
+        "icon": "zeitung.webp"
       },
       {
         "english": "key",
         "grammar": "m",
-        "german": "Schlüssel"
+        "german": "Schlüssel",
+        "icon": "schluessel.webp"
       },
       {
         "english": "rent",
         "grammar": "f",
-        "german": "Miete"
+        "german": "Miete",
+        "icon": "miete.webp",
+        "hard_icon": true
       }
     ],
     "Beschreibungen": [
       {
         "english": "big",
         "grammar": "",
-        "german": "groß"
+        "german": "groß",
+        "icon": "gross.webp",
+        "conflicts": [
+          "klein"
+        ]
       },
       {
         "english": "small",
         "grammar": "",
-        "german": "klein"
+        "german": "klein",
+        "icon": "klein.webp"
       },
       {
         "english": "bright / light",
         "grammar": "",
-        "german": "hell"
+        "german": "hell",
+        "icon": "hell.webp"
       },
       {
         "english": "dark",
         "grammar": "",
-        "german": "dunkel"
+        "german": "dunkel",
+        "icon": "dunkel.webp"
       },
       {
         "english": "expensive",
         "grammar": "",
         "german": "teuer",
-        "conflicts": ["günstig"]
+        "icon": "teuer.webp",
+        "conflicts": [
+          "günstig"
+        ]
       },
       {
         "english": "affordable / cheap",
         "grammar": "",
-        "german": "günstig"
+        "german": "günstig",
+        "icon": "guenstig.webp"
       },
       {
         "english": "modern",
         "grammar": "",
         "german": "modern",
-        "conflicts": ["neu"]
+        "icon": "modern.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "neu"
+        ]
       },
       {
         "english": "old",
         "grammar": "",
-        "german": "alt"
+        "german": "alt",
+        "icon": "alt.webp",
+        "conflicts": [
+          "neu"
+        ]
       },
       {
         "english": "new",
         "grammar": "",
-        "german": "neu"
+        "german": "neu",
+        "icon": "neu.webp",
+        "hard_icon": true
       },
       {
         "english": "quiet",
         "grammar": "",
-        "german": "ruhig"
+        "german": "ruhig",
+        "icon": "ruhig.webp",
+        "hard_icon": true
       }
     ]
   }
