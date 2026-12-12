@@ -6,61 +6,94 @@
         "english": "report / certificate",
         "grammar": "n",
         "icon": "zeugnis.webp",
-        "conflicts": ["Zertifikat", "Note"]
+        "conflicts": [
+          "Zertifikat",
+          "Note"
+        ]
       },
       {
         "german": "Note",
         "english": "grade / mark",
         "grammar": "f",
-        "icon": "note.webp"
+        "icon": "note.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "bestehen"
+        ]
       },
       {
         "german": "bestehen",
         "english": "to pass (an exam)",
-        "grammar": ""
+        "grammar": "",
+        "icon": "bestehen.webp",
+        "conflicts": [
+          "durchfallen"
+        ]
       },
       {
         "german": "durchfallen",
         "english": "to fail (an exam)",
-        "grammar": ""
+        "grammar": "",
+        "icon": "durchfallen.webp"
       },
       {
         "german": "Abschluss",
         "english": "qualification / degree",
         "grammar": "m",
         "icon": "abschluss.webp",
-        "conflicts": ["Zeugnis"]
+        "conflicts": [
+          "Zeugnis"
+        ]
       },
       {
         "german": "Abitur",
         "english": "A-levels / university entrance qualification",
         "grammar": "n",
         "icon": "abitur.webp",
-        "conflicts": ["Zeugnis"]
+        "conflicts": [
+          "Zeugnis",
+          "Gymnasium"
+        ]
       },
       {
         "german": "Gymnasium",
         "english": "grammar school",
         "grammar": "n",
         "icon": "gymnasium.webp",
-        "conflicts": ["Gesamtschule"]
+        "hard_icon": true,
+        "conflicts": [
+          "Gesamtschule",
+          "Realschule",
+          "Hauptschule"
+        ]
       },
       {
         "german": "Realschule",
         "english": "secondary school (intermediate)",
         "grammar": "f",
-        "conflicts": ["Hauptschule", "Gesamtschule"]
+        "icon": "realschule.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Hauptschule",
+          "Gesamtschule"
+        ]
       },
       {
         "german": "Hauptschule",
         "english": "lower secondary school",
         "grammar": "f",
-        "conflicts": ["Gesamtschule"]
+        "icon": "hauptschule.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Gesamtschule"
+        ]
       },
       {
         "german": "Gesamtschule",
         "english": "comprehensive school",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "gesamtschule.webp",
+        "hard_icon": true
       }
     ],
     "Berufsausbildung": [
@@ -69,57 +102,83 @@
         "english": "apprenticeship / training",
         "grammar": "f",
         "icon": "ausbildung.webp",
-        "conflicts": ["Lehre", "Ausbildungsplatz"]
+        "conflicts": [
+          "Lehre",
+          "Ausbildungsplatz",
+          "Azubi",
+          "Ausbilder"
+        ]
       },
       {
         "german": "Ausbildungsplatz",
         "english": "apprenticeship position",
         "grammar": "m",
-        "conflicts": ["Lehre"]
+        "icon": "ausbildungsplatz.webp",
+        "conflicts": [
+          "Lehre"
+        ]
       },
       {
         "german": "Azubi",
         "english": "trainee / apprentice",
         "grammar": "m",
-        "conflicts": ["Ausbilder", "Lehre"]
+        "icon": "azubi.webp",
+        "conflicts": [
+          "Ausbilder",
+          "Lehre"
+        ]
       },
       {
         "german": "Ausbilder",
         "english": "trainer / instructor",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "ausbilder.webp"
       },
       {
         "german": "Lehre",
         "english": "apprenticeship",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "lehre.webp"
       },
       {
         "german": "Betrieb",
         "english": "company / business",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "betrieb.webp"
       },
       {
         "german": "praktisch",
         "english": "practical",
-        "grammar": ""
+        "grammar": "",
+        "icon": "praktisch.webp",
+        "conflicts": [
+          "theoretisch"
+        ]
       },
       {
         "german": "theoretisch",
         "english": "theoretical",
-        "grammar": ""
+        "grammar": "",
+        "icon": "theoretisch.webp"
       },
       {
         "german": "Berufsschule",
         "english": "vocational school",
         "grammar": "f",
         "icon": "berufsschule.webp",
-        "conflicts": ["Fachschule"]
+        "hard_icon": true,
+        "conflicts": [
+          "Fachschule"
+        ]
       },
       {
         "german": "Gesellenbrief",
         "english": "journeyman's certificate",
         "grammar": "m",
-        "conflicts": ["Zertifikat"]
+        "icon": "gesellenbrief.webp",
+        "conflicts": [
+          "Zertifikat"
+        ]
       }
     ],
     "Studium": [
@@ -127,29 +186,42 @@
         "german": "Universität",
         "english": "university",
         "grammar": "f",
-        "icon": "universitaet.webp"
+        "icon": "universitaet.webp",
+        "conflicts": [
+          "Gymnasium"
+        ]
       },
       {
         "german": "Studium",
         "english": "(university) studies",
         "grammar": "n",
-        "icon": "studium.webp"
+        "icon": "studium.webp",
+        "conflicts": [
+          "Bachelor",
+          "Master"
+        ]
       },
       {
         "german": "Semester",
         "english": "semester",
-        "grammar": "n"
+        "grammar": "n",
+        "icon": "semester.webp",
+        "hard_icon": true
       },
       {
         "german": "Vorlesung",
         "english": "lecture",
         "grammar": "f",
-        "conflicts": ["Seminar"]
+        "icon": "vorlesung.webp",
+        "conflicts": [
+          "Seminar"
+        ]
       },
       {
         "german": "Seminar",
         "english": "seminar",
-        "grammar": "n"
+        "grammar": "n",
+        "icon": "seminar.webp"
       },
       {
         "german": "Stipendium",
@@ -160,23 +232,31 @@
       {
         "german": "sich einschreiben",
         "english": "to enrol / register",
-        "grammar": ""
+        "grammar": "",
+        "icon": "sich_einschreiben.webp"
       },
       {
         "german": "Bachelor",
         "english": "bachelor's degree",
         "grammar": "m",
-        "conflicts": ["Master"]
+        "icon": "bachelor.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Master"
+        ]
       },
       {
         "german": "Master",
         "english": "master's degree",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "master.webp",
+        "hard_icon": true
       },
       {
         "german": "Hausarbeit",
         "english": "written assignment / essay",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "hausarbeit_essay.webp"
       }
     ],
     "Weiterbildung": [
@@ -184,53 +264,74 @@
         "german": "Fortbildung",
         "english": "professional development / training",
         "grammar": "f",
-        "conflicts": ["Umschulung", "Workshop"]
+        "icon": "fortbildung.webp",
+        "conflicts": [
+          "Umschulung",
+          "Workshop"
+        ]
       },
       {
         "german": "Umschulung",
         "english": "retraining",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "umschulung.webp",
+        "hard_icon": true
       },
       {
         "german": "Zertifikat",
         "english": "certificate",
-        "grammar": "n"
+        "grammar": "n",
+        "icon": "zertifikat.webp"
       },
       {
         "german": "berufsbegleitend",
         "english": "part-time (alongside work)",
-        "grammar": ""
+        "grammar": "",
+        "icon": "berufsbegleitend.webp",
+        "hard_icon": true
       },
       {
         "german": "sich qualifizieren",
         "english": "to qualify oneself",
-        "grammar": ""
+        "grammar": "",
+        "icon": "sich_qualifizieren.webp",
+        "hard_icon": true
       },
       {
         "german": "Workshop",
         "english": "workshop",
-        "grammar": "m"
+        "grammar": "m",
+        "icon": "workshop.webp"
       },
       {
         "german": "Volkshochschule",
         "english": "adult education centre",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "volkshochschule.webp",
+        "hard_icon": true
       },
       {
         "german": "Fachschule",
         "english": "technical college",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "fachschule.webp",
+        "hard_icon": true
       },
       {
         "german": "Fernstudium",
         "english": "distance learning",
         "grammar": "n",
-        "conflicts": ["Studium"]
+        "icon": "fernstudium.webp",
+        "conflicts": [
+          "Studium"
+        ]
       },
       {
         "german": "Anerkennung",
         "english": "recognition (of qualifications)",
-        "grammar": "f"
+        "grammar": "f",
+        "icon": "anerkennung.webp",
+        "hard_icon": true
       }
     ]
   }
