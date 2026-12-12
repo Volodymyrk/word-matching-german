@@ -4,52 +4,73 @@
       {
         "english": "hello",
         "grammar": "",
-        "german": "Hallo"
+        "german": "Hallo",
+        "icon": "hallo.webp",
+        "conflicts": [
+          "Tschüss"
+        ]
       },
       {
         "english": "bye",
         "grammar": "",
-        "german": "Tschüss"
+        "german": "Tschüss",
+        "icon": "tschuess.webp"
       },
       {
         "english": "please",
         "grammar": "",
-        "german": "bitte"
+        "german": "bitte",
+        "icon": "bitte.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "danke"
+        ]
       },
       {
         "english": "thank you",
         "grammar": "",
-        "german": "danke"
+        "german": "danke",
+        "icon": "danke.webp",
+        "hard_icon": true
       },
       {
         "english": "yes",
         "grammar": "",
-        "german": "ja"
+        "german": "ja",
+        "icon": "ja.webp"
       },
       {
         "english": "no",
         "grammar": "",
-        "german": "nein"
+        "german": "nein",
+        "icon": "nein.webp"
       },
       {
         "english": "also / too",
         "grammar": "",
-        "german": "auch"
+        "german": "auch",
+        "icon": "auch.webp",
+        "hard_icon": true
       },
       {
         "english": "very",
         "grammar": "",
-        "german": "sehr"
+        "german": "sehr",
+        "icon": "sehr.webp",
+        "hard_icon": true
       },
       {
         "english": "good",
         "grammar": "",
-        "german": "gut"
+        "german": "gut",
+        "icon": "gut.webp"
       },
       {
         "english": "sorry / excuse me",
         "grammar": "",
-        "german": "Entschuldigung"
+        "german": "Entschuldigung",
+        "icon": "entschuldigung.webp",
+        "hard_icon": true
       }
     ],
     "Persönliche Angaben": [
@@ -57,104 +78,135 @@
         "english": "name",
         "grammar": "m",
         "german": "Name",
-        "conflicts": ["Vorname", "Nachname"]
+        "icon": "name.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Vorname",
+          "Nachname"
+        ]
       },
       {
         "english": "first name",
         "grammar": "m",
-        "german": "Vorname"
+        "german": "Vorname",
+        "icon": "vorname.webp",
+        "hard_icon": true
       },
       {
         "english": "last name",
         "grammar": "m",
-        "german": "Nachname"
+        "german": "Nachname",
+        "icon": "nachname.webp",
+        "hard_icon": true
       },
       {
         "english": "address",
         "grammar": "f",
-        "german": "Adresse"
+        "german": "Adresse",
+        "icon": "adresse.webp"
       },
       {
         "english": "street",
         "grammar": "f",
-        "german": "Straße"
+        "german": "Straße",
+        "icon": "strasse.webp"
       },
       {
         "english": "city",
         "grammar": "f",
-        "german": "Stadt"
+        "german": "Stadt",
+        "icon": "stadt.webp"
       },
       {
         "english": "country",
         "grammar": "n",
-        "german": "Land"
+        "german": "Land",
+        "icon": "land.webp",
+        "conflicts": [
+          "Nationalität"
+        ]
       },
       {
         "english": "age",
         "grammar": "n",
-        "german": "Alter"
+        "german": "Alter",
+        "icon": "alter.webp"
       },
       {
         "english": "language",
         "grammar": "f",
-        "german": "Sprache"
+        "german": "Sprache",
+        "icon": "sprache.webp"
       },
       {
         "english": "nationality",
         "grammar": "f",
-        "german": "Nationalität"
+        "german": "Nationalität",
+        "icon": "nationalitaet.webp"
       }
     ],
     "Wichtige Verben": [
       {
         "english": "to be called",
         "grammar": "",
-        "german": "heißen"
+        "german": "heißen",
+        "icon": "heissen.webp",
+        "hard_icon": true
       },
       {
         "english": "to come",
         "grammar": "",
-        "german": "kommen"
+        "german": "kommen",
+        "icon": "kommen.webp"
       },
       {
         "english": "to live",
         "grammar": "",
-        "german": "wohnen"
+        "german": "wohnen",
+        "icon": "wohnen.webp"
       },
       {
         "english": "to speak",
         "grammar": "",
-        "german": "sprechen"
+        "german": "sprechen",
+        "icon": "sprechen.webp"
       },
       {
         "english": "to understand",
         "grammar": "",
-        "german": "verstehen"
+        "german": "verstehen",
+        "icon": "verstehen.webp"
       },
       {
         "english": "to write",
         "grammar": "",
-        "german": "schreiben"
+        "german": "schreiben",
+        "icon": "schreiben.webp"
       },
       {
         "english": "to read",
         "grammar": "",
-        "german": "lesen"
+        "german": "lesen",
+        "icon": "lesen.webp"
       },
       {
         "english": "to ask",
         "grammar": "",
-        "german": "fragen"
+        "german": "fragen",
+        "icon": "fragen.webp"
       },
       {
         "english": "to spell",
         "grammar": "",
-        "german": "buchstabieren"
+        "german": "buchstabieren",
+        "icon": "buchstabieren.webp"
       },
       {
         "english": "to be",
         "grammar": "",
-        "german": "sein"
+        "german": "sein",
+        "icon": "sein.webp",
+        "hard_icon": true
       }
     ],
     "Personen": [
@@ -162,54 +214,74 @@
         "english": "man",
         "grammar": "m",
         "german": "Mann",
-        "conflicts": ["Herr"]
+        "icon": "mann.webp",
+        "conflicts": [
+          "Herr"
+        ]
       },
       {
         "english": "woman",
         "grammar": "f",
         "german": "Frau",
-        "conflicts": ["Dame"]
+        "icon": "frau.webp",
+        "conflicts": [
+          "Dame"
+        ]
       },
       {
         "english": "child",
         "grammar": "n",
-        "german": "Kind"
+        "german": "Kind",
+        "icon": "kind.webp"
       },
       {
         "english": "boy",
         "grammar": "m",
-        "german": "Junge"
+        "german": "Junge",
+        "icon": "junge.webp"
       },
       {
         "english": "girl",
         "grammar": "n",
-        "german": "Mädchen"
+        "german": "Mädchen",
+        "icon": "maedchen.webp"
       },
       {
         "english": "person",
         "grammar": "f",
-        "german": "Person"
+        "german": "Person",
+        "icon": "person.webp",
+        "conflicts": [
+          "Mann",
+          "Frau"
+        ]
       },
       {
         "english": "mister / gentleman",
         "grammar": "m",
-        "german": "Herr"
+        "german": "Herr",
+        "icon": "herr.webp"
       },
       {
         "english": "lady",
         "grammar": "f",
-        "german": "Dame"
+        "german": "Dame",
+        "icon": "dame.webp"
       },
       {
         "english": "friend (m)",
         "grammar": "m",
         "german": "Freund",
-        "conflicts": ["Freundin"]
+        "icon": "freund.webp",
+        "conflicts": [
+          "Freundin"
+        ]
       },
       {
         "english": "friend (f)",
         "grammar": "f",
-        "german": "Freundin"
+        "german": "Freundin",
+        "icon": "freundin.webp"
       }
     ]
   }

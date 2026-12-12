@@ -4,107 +4,133 @@
       {
         "english": "bread",
         "grammar": "n",
-        "german": "Brot"
+        "german": "Brot",
+        "icon": "brot.webp"
       },
       {
         "english": "butter",
         "grammar": "f",
-        "german": "Butter"
+        "german": "Butter",
+        "icon": "butter.webp"
       },
       {
         "english": "egg",
         "grammar": "n",
-        "german": "Ei"
+        "german": "Ei",
+        "icon": "ei.webp"
       },
       {
         "english": "cheese",
         "grammar": "m",
-        "german": "Käse"
+        "german": "Käse",
+        "icon": "kaese.webp"
       },
       {
         "english": "sausage",
         "grammar": "f",
         "german": "Wurst",
-        "conflicts": ["Fleisch"]
+        "conflicts": [
+          "Fleisch"
+        ],
+        "icon": "wurst.webp"
       },
       {
         "english": "meat",
         "grammar": "n",
-        "german": "Fleisch"
+        "german": "Fleisch",
+        "icon": "fleisch.webp"
       },
       {
         "english": "fish",
         "grammar": "m",
-        "german": "Fisch"
+        "german": "Fisch",
+        "icon": "fisch.webp"
       },
       {
         "english": "vegetables",
         "grammar": "n",
         "german": "Gemüse",
-        "conflicts": ["Salat"]
+        "conflicts": [
+          "Salat"
+        ],
+        "icon": "gemuese.webp"
       },
       {
         "english": "fruit",
         "grammar": "n",
-        "german": "Obst"
+        "german": "Obst",
+        "icon": "obst.webp"
       },
       {
         "english": "salad / lettuce",
         "grammar": "m",
-        "german": "Salat"
+        "german": "Salat",
+        "icon": "salat.webp"
       }
     ],
     "Küche und Vorrat": [
       {
         "english": "salt",
         "grammar": "n",
-        "german": "Salz"
+        "german": "Salz",
+        "icon": "salz.webp"
       },
       {
         "english": "sugar",
         "grammar": "m",
         "german": "Zucker",
-        "conflicts": ["Salz"]
+        "conflicts": [
+          "Salz"
+        ],
+        "icon": "zucker.webp"
       },
       {
         "english": "flour",
         "grammar": "n",
-        "german": "Mehl"
+        "german": "Mehl",
+        "icon": "mehl.webp"
       },
       {
         "english": "oil",
         "grammar": "n",
-        "german": "Öl"
+        "german": "Öl",
+        "icon": "oel.webp"
       },
       {
         "english": "honey",
         "grammar": "m",
-        "german": "Honig"
+        "german": "Honig",
+        "icon": "honig.webp"
       },
       {
         "english": "pepper",
         "grammar": "m",
-        "german": "Pfeffer"
+        "german": "Pfeffer",
+        "icon": "pfeffer.webp"
       },
       {
         "english": "jam",
         "grammar": "f",
-        "german": "Marmelade"
+        "german": "Marmelade",
+        "icon": "marmelade.webp"
       },
       {
         "english": "pasta / noodles",
         "grammar": "f",
-        "german": "Nudeln"
+        "german": "Nudeln",
+        "icon": "nudeln.webp"
       },
       {
         "english": "rice",
         "grammar": "m",
-        "german": "Reis"
+        "german": "Reis",
+        "icon": "reis.webp"
       },
       {
         "english": "yoghurt",
         "grammar": "m",
-        "german": "Joghurt"
+        "german": "Joghurt",
+        "icon": "joghurt.webp"
       }
     ],
     "Getränke": [
@@ -112,109 +138,152 @@
         "english": "water",
         "grammar": "n",
         "german": "Wasser",
-        "conflicts": ["Mineralwasser"]
+        "conflicts": [
+          "Mineralwasser"
+        ],
+        "icon": "wasser.webp"
       },
       {
         "english": "coffee",
         "grammar": "m",
         "german": "Kaffee",
-        "conflicts": ["Kakao"]
+        "conflicts": [
+          "Kakao"
+        ],
+        "icon": "kaffee.webp"
       },
       {
         "english": "tea",
         "grammar": "m",
-        "german": "Tee"
+        "german": "Tee",
+        "icon": "tee.webp"
       },
       {
         "english": "milk",
         "grammar": "f",
-        "german": "Milch"
+        "german": "Milch",
+        "icon": "milch.webp"
       },
       {
         "english": "juice",
         "grammar": "m",
         "german": "Saft",
-        "conflicts": ["Frühstück", "Limonade"]
+        "conflicts": [
+          "Frühstück",
+          "Limonade"
+        ],
+        "icon": "saft.webp"
       },
       {
         "english": "beer",
         "grammar": "n",
-        "german": "Bier"
+        "german": "Bier",
+        "icon": "bier.webp"
       },
       {
         "english": "wine",
         "grammar": "m",
-        "german": "Wein"
+        "german": "Wein",
+        "icon": "wein.webp"
       },
       {
         "english": "lemonade",
         "grammar": "f",
-        "german": "Limonade"
+        "german": "Limonade",
+        "icon": "limonade.webp"
       },
       {
         "english": "cocoa",
         "grammar": "m",
-        "german": "Kakao"
+        "german": "Kakao",
+        "icon": "kakao.webp"
       },
       {
         "english": "mineral water",
         "grammar": "n",
-        "german": "Mineralwasser"
+        "german": "Mineralwasser",
+        "icon": "mineralwasser.webp"
       }
     ],
     "Mahlzeiten": [
       {
         "english": "breakfast",
         "grammar": "n",
-        "german": "Frühstück"
+        "german": "Frühstück",
+        "icon": "fruehstueck.webp",
+        "conflicts": [
+          "Mittagessen",
+          "Abendessen"
+        ]
       },
       {
         "english": "lunch",
         "grammar": "n",
-        "german": "Mittagessen"
+        "german": "Mittagessen",
+        "icon": "mittagessen.webp",
+        "conflicts": [
+          "Abendessen"
+        ]
       },
       {
         "english": "dinner",
         "grammar": "n",
-        "german": "Abendessen"
+        "german": "Abendessen",
+        "icon": "abendessen.webp"
       },
       {
         "english": "meal",
         "grammar": "f",
         "german": "Mahlzeit",
-        "conflicts": ["Frühstück", "Mittagessen", "Abendessen", "Snack"]
+        "conflicts": [
+          "Frühstück",
+          "Mittagessen",
+          "Abendessen",
+          "Snack"
+        ],
+        "icon": "mahlzeit.webp"
       },
       {
         "english": "snack",
         "grammar": "m",
-        "german": "Snack"
+        "german": "Snack",
+        "icon": "snack.webp"
       },
       {
         "english": "hunger",
         "grammar": "m",
         "german": "Hunger",
-        "conflicts": ["essen"]
+        "conflicts": [
+          "essen"
+        ],
+        "icon": "hunger.webp"
       },
       {
         "english": "thirst",
         "grammar": "m",
         "german": "Durst",
-        "conflicts": ["trinken"]
+        "conflicts": [
+          "trinken"
+        ],
+        "icon": "durst.webp"
       },
       {
         "english": "to cook",
         "grammar": "",
-        "german": "kochen"
+        "german": "kochen",
+        "icon": "kochen.webp"
       },
       {
         "english": "to eat",
         "grammar": "",
-        "german": "essen"
+        "german": "essen",
+        "icon": "essen.webp"
       },
       {
         "english": "to drink",
         "grammar": "",
-        "german": "trinken"
+        "german": "trinken",
+        "icon": "trinken.webp"
       }
     ],
     "Im Restaurant": [
@@ -222,54 +291,71 @@
         "english": "restaurant",
         "grammar": "n",
         "german": "Restaurant",
-        "conflicts": ["Café"]
+        "conflicts": [
+          "Café"
+        ],
+        "icon": "restaurant.webp"
       },
       {
         "english": "café",
         "grammar": "n",
-        "german": "Café"
+        "german": "Café",
+        "icon": "café.webp"
       },
       {
         "english": "menu",
         "grammar": "f",
-        "german": "Speisekarte"
+        "german": "Speisekarte",
+        "icon": "speisekarte.webp"
       },
       {
         "english": "order",
         "grammar": "f",
         "german": "Bestellung",
-        "conflicts": ["bestellen"]
+        "conflicts": [
+          "bestellen"
+        ],
+        "icon": "bestellung.webp"
       },
       {
         "english": "waiter",
         "grammar": "m",
-        "german": "Kellner"
+        "german": "Kellner",
+        "icon": "kellner.webp"
       },
       {
         "english": "bill",
         "grammar": "f",
         "german": "Rechnung",
-        "conflicts": ["zahlen", "Trinkgeld"]
+        "conflicts": [
+          "zahlen",
+          "Trinkgeld"
+        ],
+        "icon": "rechnung.webp"
       },
       {
         "english": "tip",
         "grammar": "n",
-        "german": "Trinkgeld"
+        "german": "Trinkgeld",
+        "icon": "trinkgeld.webp"
       },
       {
         "english": "delicious",
         "grammar": "",
-        "german": "lecker"
+        "german": "lecker",
+        "icon": "lecker.webp"
       },
       {
         "english": "to order",
         "grammar": "",
-        "german": "bestellen"
+        "german": "bestellen",
+        "icon": "bestellen.webp"
       },
       {
         "english": "to pay",
         "grammar": "",
-        "german": "zahlen"
+        "german": "zahlen",
+        "icon": "zahlen.webp"
       }
     ]
   }

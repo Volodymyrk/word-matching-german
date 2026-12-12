@@ -4,105 +4,157 @@
       {
         "english": "beautiful / nice",
         "grammar": "",
-        "german": "schön"
+        "german": "schön",
+        "icon": "schoen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "hässlich"
+        ]
       },
       {
         "english": "ugly",
         "grammar": "",
-        "german": "hässlich"
+        "german": "hässlich",
+        "icon": "haesslich.webp",
+        "hard_icon": true
       },
       {
         "english": "interesting",
         "grammar": "",
-        "german": "interessant"
+        "german": "interessant",
+        "icon": "interessant.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "langweilig"
+        ]
       },
       {
         "english": "boring",
         "grammar": "",
-        "german": "langweilig"
+        "german": "langweilig",
+        "icon": "langweilig.webp"
       },
       {
         "english": "difficult",
         "grammar": "",
         "german": "schwierig",
-        "conflicts": ["schwer"]
+        "icon": "schwierig.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "schwer",
+          "einfach"
+        ]
       },
       {
         "english": "easy / simple",
         "grammar": "",
-        "german": "einfach"
+        "german": "einfach",
+        "icon": "einfach.webp",
+        "hard_icon": true
       },
       {
         "english": "important",
         "grammar": "",
-        "german": "wichtig"
+        "german": "wichtig",
+        "icon": "wichtig.webp",
+        "hard_icon": true
       },
       {
         "english": "correct / right",
         "grammar": "",
-        "german": "richtig"
+        "german": "richtig",
+        "icon": "richtig.webp",
+        "conflicts": [
+          "falsch"
+        ]
       },
       {
         "english": "wrong / false",
         "grammar": "",
-        "german": "falsch"
+        "german": "falsch",
+        "icon": "falsch.webp"
       },
       {
         "english": "possible",
         "grammar": "",
-        "german": "möglich"
+        "german": "möglich",
+        "icon": "moeglich.webp",
+        "hard_icon": true
       }
     ],
     "Größe und Qualität": [
       {
         "english": "wide / broad",
         "grammar": "",
-        "german": "breit"
+        "german": "breit",
+        "icon": "breit.webp",
+        "hard_icon": true
       },
       {
         "english": "long",
         "grammar": "",
-        "german": "lang"
+        "german": "lang",
+        "icon": "lang.webp",
+        "conflicts": [
+          "kurz"
+        ]
       },
       {
         "english": "short",
         "grammar": "",
-        "german": "kurz"
+        "german": "kurz",
+        "icon": "kurz.webp"
       },
       {
         "english": "tall / high",
         "grammar": "",
-        "german": "hoch"
+        "german": "hoch",
+        "icon": "hoch.webp",
+        "conflicts": [
+          "tief"
+        ]
       },
       {
         "english": "deep / low",
         "grammar": "",
-        "german": "tief"
+        "german": "tief",
+        "icon": "tief.webp"
       },
       {
         "english": "fast",
         "grammar": "",
-        "german": "schnell"
+        "german": "schnell",
+        "icon": "schnell.webp",
+        "conflicts": [
+          "langsam"
+        ]
       },
       {
         "english": "slow",
         "grammar": "",
-        "german": "langsam"
+        "german": "langsam",
+        "icon": "langsam.webp"
       },
       {
         "english": "loud",
         "grammar": "",
-        "german": "laut"
+        "german": "laut",
+        "icon": "laut.webp",
+        "conflicts": [
+          "leise"
+        ]
       },
       {
         "english": "quiet / soft (sound)",
         "grammar": "",
-        "german": "leise"
+        "german": "leise",
+        "icon": "leise.webp"
       },
       {
         "english": "heavy / difficult",
         "grammar": "",
-        "german": "schwer"
+        "german": "schwer",
+        "icon": "schwer.webp"
       }
     ],
     "Gefühle": [
@@ -110,54 +162,82 @@
         "english": "happy",
         "grammar": "",
         "german": "glücklich",
-        "conflicts": ["froh", "zufrieden"]
+        "icon": "gluecklich.webp",
+        "conflicts": [
+          "froh",
+          "zufrieden",
+          "aufgeregt"
+        ]
       },
       {
         "english": "sad",
         "grammar": "",
-        "german": "traurig"
+        "german": "traurig",
+        "icon": "traurig.webp",
+        "conflicts": [
+          "allein"
+        ]
       },
       {
         "english": "nervous",
         "grammar": "",
         "german": "nervös",
-        "conflicts": ["aufgeregt"]
+        "icon": "nervoes.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "aufgeregt"
+        ]
       },
       {
         "english": "relaxed",
         "grammar": "",
-        "german": "entspannt"
+        "german": "entspannt",
+        "icon": "entspannt.webp",
+        "conflicts": [
+          "zufrieden"
+        ]
       },
       {
         "english": "excited",
         "grammar": "",
-        "german": "aufgeregt"
+        "german": "aufgeregt",
+        "icon": "aufgeregt.webp",
+        "hard_icon": true
       },
       {
         "english": "satisfied / content",
         "grammar": "",
-        "german": "zufrieden"
+        "german": "zufrieden",
+        "icon": "zufrieden.webp",
+        "hard_icon": true
       },
       {
         "english": "glad / pleased",
         "grammar": "",
         "german": "froh",
-        "conflicts": ["zufrieden"]
+        "icon": "froh.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "zufrieden"
+        ]
       },
       {
         "english": "hungry",
         "grammar": "",
-        "german": "hungrig"
+        "german": "hungrig",
+        "icon": "hungrig.webp"
       },
       {
         "english": "thirsty",
         "grammar": "",
-        "german": "durstig"
+        "german": "durstig",
+        "icon": "durstig.webp"
       },
       {
         "english": "alone",
         "grammar": "",
-        "german": "allein"
+        "german": "allein",
+        "icon": "allein.webp"
       }
     ]
   }

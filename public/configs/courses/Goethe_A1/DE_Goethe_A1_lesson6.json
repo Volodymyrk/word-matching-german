@@ -5,54 +5,70 @@
         "english": "doctor (m)",
         "grammar": "m",
         "german": "Arzt",
-        "conflicts": ["Ärztin"]
+        "icon": "arzt.webp",
+        "conflicts": [
+          "Ärztin"
+        ]
       },
       {
         "english": "doctor (f)",
         "grammar": "f",
-        "german": "Ärztin"
+        "german": "Ärztin",
+        "icon": "aerztin.webp"
       },
       {
         "english": "teacher (m)",
         "grammar": "m",
         "german": "Lehrer",
-        "conflicts": ["Lehrerin"]
+        "icon": "lehrer.webp",
+        "conflicts": [
+          "Lehrerin"
+        ]
       },
       {
         "english": "teacher (f)",
         "grammar": "f",
-        "german": "Lehrerin"
+        "german": "Lehrerin",
+        "icon": "lehrerin.webp"
       },
       {
         "english": "salesperson (m)",
         "grammar": "m",
-        "german": "Verkäufer"
+        "german": "Verkäufer",
+        "icon": "verkaeufer.webp"
       },
       {
         "english": "nurse (f)",
         "grammar": "f",
         "german": "Krankenschwester",
-        "conflicts": ["Ärztin"]
+        "icon": "krankenschwester.webp",
+        "conflicts": [
+          "Ärztin"
+        ]
       },
       {
         "english": "police officer (m)",
         "grammar": "m",
-        "german": "Polizist"
+        "german": "Polizist",
+        "icon": "polizist.webp"
       },
       {
         "english": "chef (m)",
         "grammar": "m",
-        "german": "Koch"
+        "german": "Koch",
+        "icon": "koch.webp"
       },
       {
         "english": "mechanic (m)",
         "grammar": "m",
-        "german": "Mechaniker"
+        "german": "Mechaniker",
+        "icon": "mechaniker.webp"
       },
       {
         "english": "engineer (m)",
         "grammar": "m",
-        "german": "Ingenieur"
+        "german": "Ingenieur",
+        "icon": "ingenieur.webp"
       }
     ],
     "Arbeitsplatz": [
@@ -60,113 +76,158 @@
         "english": "work / job",
         "grammar": "f",
         "german": "Arbeit",
-        "conflicts": ["arbeiten"]
+        "icon": "arbeit.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "arbeiten"
+        ]
       },
       {
         "english": "profession",
         "grammar": "m",
         "german": "Beruf",
-        "conflicts": ["Arbeit"]
+        "icon": "beruf.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Arbeit"
+        ]
       },
       {
         "english": "office",
         "grammar": "n",
-        "german": "Büro"
+        "german": "Büro",
+        "icon": "buero.webp"
       },
       {
         "english": "company / firm",
         "grammar": "f",
         "german": "Firma",
-        "conflicts": ["Büro"]
+        "icon": "firma.webp",
+        "conflicts": [
+          "Büro"
+        ]
       },
       {
         "english": "boss (m)",
         "grammar": "m",
-        "german": "Chef"
+        "german": "Chef",
+        "icon": "chef.webp"
       },
       {
         "english": "colleague (m)",
         "grammar": "m",
-        "german": "Kollege"
+        "german": "Kollege",
+        "icon": "kollege.webp"
       },
       {
         "english": "salary",
         "grammar": "n",
         "german": "Gehalt",
-        "conflicts": ["verdienen"]
+        "icon": "gehalt.webp",
+        "conflicts": [
+          "verdienen"
+        ]
       },
       {
         "english": "position / job opening",
         "grammar": "f",
         "german": "Stelle",
-        "conflicts": ["Arbeit"]
+        "icon": "stelle.webp",
+        "conflicts": [
+          "Arbeit"
+        ]
       },
       {
         "english": "to work",
         "grammar": "",
-        "german": "arbeiten"
+        "german": "arbeiten",
+        "icon": "arbeiten.webp"
       },
       {
         "english": "to earn",
         "grammar": "",
-        "german": "verdienen"
+        "german": "verdienen",
+        "icon": "verdienen.webp",
+        "hard_icon": true
       }
     ],
     "Ausbildung": [
       {
         "english": "school",
         "grammar": "f",
-        "german": "Schule"
+        "german": "Schule",
+        "icon": "schule.webp"
       },
       {
         "english": "university",
         "grammar": "f",
         "german": "Universität",
-        "conflicts": ["Studium"]
+        "icon": "universitaet.webp",
+        "conflicts": [
+          "Studium"
+        ]
       },
       {
         "english": "student (m)",
         "grammar": "m",
         "german": "Student",
-        "conflicts": ["Studentin"]
+        "icon": "student.webp",
+        "conflicts": [
+          "Studentin"
+        ]
       },
       {
         "english": "student (f)",
         "grammar": "f",
-        "german": "Studentin"
+        "german": "Studentin",
+        "icon": "studentin.webp"
       },
       {
         "english": "studies / degree course",
         "grammar": "n",
         "german": "Studium",
-        "conflicts": ["studieren"]
+        "icon": "studium.webp",
+        "conflicts": [
+          "studieren"
+        ]
       },
       {
         "english": "course",
         "grammar": "m",
-        "german": "Kurs"
+        "german": "Kurs",
+        "icon": "kurs.webp",
+        "hard_icon": true
       },
       {
         "english": "to learn",
         "grammar": "",
         "german": "lernen",
-        "conflicts": ["studieren"]
+        "icon": "lernen.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "studieren"
+        ]
       },
       {
         "english": "to study",
         "grammar": "",
-        "german": "studieren"
+        "german": "studieren",
+        "icon": "studieren.webp"
       },
       {
         "english": "qualification / degree",
         "grammar": "m",
         "german": "Abschluss",
-        "conflicts": ["Zeugnis"]
+        "icon": "abschluss.webp",
+        "conflicts": [
+          "Zeugnis"
+        ]
       },
       {
         "english": "certificate / report",
         "grammar": "n",
-        "german": "Zeugnis"
+        "german": "Zeugnis",
+        "icon": "zeugnis.webp"
       }
     ]
   }

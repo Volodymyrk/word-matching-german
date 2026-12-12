@@ -4,54 +4,87 @@
       {
         "english": "family",
         "grammar": "f",
-        "german": "Familie"
+        "german": "Familie",
+        "icon": "familie.webp",
+        "conflicts": [
+          "Eltern"
+        ]
       },
       {
         "english": "mother",
         "grammar": "f",
-        "german": "Mutter"
+        "german": "Mutter",
+        "icon": "mutter.webp",
+        "conflicts": [
+          "Tochter",
+          "Sohn"
+        ]
       },
       {
         "english": "father",
         "grammar": "m",
-        "german": "Vater"
+        "german": "Vater",
+        "icon": "vater.webp",
+        "conflicts": [
+          "Neffe",
+          "Tochter"
+        ]
       },
       {
         "english": "brother",
         "grammar": "m",
-        "german": "Bruder"
+        "german": "Bruder",
+        "icon": "bruder.webp",
+        "conflicts": [
+          "Cousin"
+        ]
       },
       {
         "english": "sister",
         "grammar": "f",
-        "german": "Schwester"
+        "german": "Schwester",
+        "icon": "schwester.webp",
+        "conflicts": [
+          "Cousine"
+        ]
       },
       {
         "english": "son",
         "grammar": "m",
-        "german": "Sohn"
+        "german": "Sohn",
+        "icon": "sohn.webp"
       },
       {
         "english": "daughter",
         "grammar": "f",
-        "german": "Tochter"
+        "german": "Tochter",
+        "icon": "tochter.webp"
       },
       {
         "english": "baby",
         "grammar": "n",
-        "german": "Baby"
+        "german": "Baby",
+        "icon": "baby.webp"
       },
       {
         "english": "parents",
         "grammar": "",
         "german": "Eltern",
-        "conflicts": ["Mutter", "Vater"]
+        "icon": "eltern.webp",
+        "conflicts": [
+          "Mutter",
+          "Vater"
+        ]
       },
       {
         "english": "siblings",
         "grammar": "",
         "german": "Geschwister",
-        "conflicts": ["Bruder", "Schwester"]
+        "icon": "geschwister.webp",
+        "conflicts": [
+          "Bruder",
+          "Schwester"
+        ]
       }
     ],
     "Großfamilie": [
@@ -59,54 +92,77 @@
         "english": "grandmother",
         "grammar": "f",
         "german": "Großmutter",
-        "conflicts": ["Oma", "Großvater"]
+        "icon": "grossmutter.webp",
+        "conflicts": [
+          "Oma",
+          "Großvater"
+        ]
       },
       {
         "english": "grandfather",
         "grammar": "m",
         "german": "Großvater",
-        "conflicts": ["Opa"]
+        "icon": "grossvater.webp",
+        "conflicts": [
+          "Opa"
+        ]
       },
       {
         "english": "grandma",
         "grammar": "f",
-        "german": "Oma"
+        "german": "Oma",
+        "icon": "oma.webp"
       },
       {
         "english": "grandpa",
         "grammar": "m",
-        "german": "Opa"
+        "german": "Opa",
+        "icon": "opa.webp"
       },
       {
         "english": "aunt",
         "grammar": "f",
-        "german": "Tante"
+        "german": "Tante",
+        "icon": "tante.webp",
+        "hard_icon": true
       },
       {
         "english": "uncle",
         "grammar": "m",
-        "german": "Onkel"
+        "german": "Onkel",
+        "icon": "onkel.webp",
+        "hard_icon": true
       },
       {
         "english": "male cousin",
         "grammar": "m",
         "german": "Cousin",
-        "conflicts": ["Cousine"]
+        "icon": "cousin.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Cousine"
+        ]
       },
       {
         "english": "female cousin",
         "grammar": "f",
-        "german": "Cousine"
+        "german": "Cousine",
+        "icon": "cousine.webp",
+        "hard_icon": true
       },
       {
         "english": "nephew",
         "grammar": "m",
-        "german": "Neffe"
+        "german": "Neffe",
+        "icon": "neffe.webp",
+        "hard_icon": true
       },
       {
         "english": "niece",
         "grammar": "f",
-        "german": "Nichte"
+        "german": "Nichte",
+        "icon": "nichte.webp",
+        "hard_icon": true
       }
     ],
     "Beziehungen": [
@@ -114,54 +170,75 @@
         "english": "husband",
         "grammar": "m",
         "german": "Ehemann",
-        "conflicts": ["Ehefrau"]
+        "icon": "ehemann.webp",
+        "conflicts": [
+          "Ehefrau"
+        ]
       },
       {
         "english": "wife",
         "grammar": "f",
-        "german": "Ehefrau"
+        "german": "Ehefrau",
+        "icon": "ehefrau.webp"
       },
       {
         "english": "partner (m)",
         "grammar": "m",
         "german": "Partner",
-        "conflicts": ["Partnerin"]
+        "icon": "partner.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Partnerin"
+        ]
       },
       {
         "english": "partner (f)",
         "grammar": "f",
-        "german": "Partnerin"
+        "german": "Partnerin",
+        "icon": "partnerin.webp",
+        "hard_icon": true
       },
       {
         "english": "married",
         "grammar": "",
-        "german": "verheiratet"
+        "german": "verheiratet",
+        "icon": "verheiratet.webp"
       },
       {
         "english": "single",
         "grammar": "",
-        "german": "ledig"
+        "german": "ledig",
+        "icon": "ledig.webp",
+        "hard_icon": true
       },
       {
         "english": "neighbour (m)",
         "grammar": "m",
         "german": "Nachbar",
-        "conflicts": ["Nachbarin"]
+        "icon": "nachbar.webp",
+        "conflicts": [
+          "Nachbarin"
+        ]
       },
       {
         "english": "neighbour (f)",
         "grammar": "f",
-        "german": "Nachbarin"
+        "german": "Nachbarin",
+        "icon": "nachbarin.webp"
       },
       {
         "english": "acquaintance",
         "grammar": "m",
-        "german": "Bekannte"
+        "german": "Bekannte",
+        "icon": "bekannte.webp",
+        "hard_icon": true
       },
       {
         "english": "together",
         "grammar": "",
-        "german": "zusammen"
+        "german": "zusammen",
+        "icon": "zusammen.webp",
+        "hard_icon": true
       }
     ]
   }

@@ -5,57 +5,80 @@
         "english": "bus",
         "grammar": "m",
         "german": "Bus",
-        "conflicts": ["Straßenbahn"]
+        "icon": "bus.webp",
+        "conflicts": [
+          "Straßenbahn"
+        ]
       },
       {
         "english": "train",
         "grammar": "m",
         "german": "Zug",
-        "conflicts": ["Bahnhof"]
+        "icon": "zug.webp",
+        "conflicts": [
+          "Bahnhof"
+        ]
       },
       {
         "english": "car",
         "grammar": "n",
         "german": "Auto",
-        "conflicts": ["Taxi"]
+        "icon": "auto.webp",
+        "conflicts": [
+          "Taxi"
+        ]
       },
       {
         "english": "motorbike",
         "grammar": "n",
         "german": "Motorrad",
-        "conflicts": ["Fahrrad"]
+        "icon": "motorrad.webp",
+        "conflicts": [
+          "Fahrrad"
+        ]
       },
       {
         "english": "aeroplane",
         "grammar": "n",
         "german": "Flugzeug",
-        "conflicts": ["Flughafen"]
+        "icon": "flugzeug.webp",
+        "conflicts": [
+          "Flughafen"
+        ]
       },
       {
         "english": "ship",
         "grammar": "n",
-        "german": "Schiff"
+        "german": "Schiff",
+        "icon": "schiff.webp"
       },
       {
         "english": "underground / subway",
         "grammar": "f",
         "german": "U-Bahn",
-        "conflicts": ["Zug", "Straßenbahn"]
+        "icon": "u-bahn.webp",
+        "conflicts": [
+          "Zug",
+          "Straßenbahn"
+        ]
       },
       {
         "english": "taxi",
         "grammar": "n",
-        "german": "Taxi"
+        "german": "Taxi",
+        "icon": "taxi.webp"
       },
       {
         "english": "tram",
         "grammar": "f",
-        "german": "Straßenbahn"
+        "german": "Straßenbahn",
+        "icon": "strassenbahn.webp"
       },
       {
         "english": "bicycle",
         "grammar": "n",
-        "german": "Fahrrad"
+        "german": "Fahrrad",
+        "icon": "fahrrad.webp"
       }
     ],
     "Bahnhof und Flughafen": [
@@ -63,107 +86,149 @@
         "english": "train station",
         "grammar": "m",
         "german": "Bahnhof",
-        "conflicts": ["Gleis"]
+        "icon": "bahnhof.webp",
+        "conflicts": [
+          "Gleis"
+        ]
       },
       {
         "english": "airport",
         "grammar": "m",
-        "german": "Flughafen"
+        "german": "Flughafen",
+        "icon": "flughafen.webp"
       },
       {
         "english": "departure",
         "grammar": "f",
         "german": "Abfahrt",
-        "conflicts": ["Ankunft"]
+        "icon": "abfahrt.webp",
+        "conflicts": [
+          "Ankunft"
+        ]
       },
       {
         "english": "arrival",
         "grammar": "f",
-        "german": "Ankunft"
+        "german": "Ankunft",
+        "icon": "ankunft.webp"
       },
       {
         "english": "ticket",
         "grammar": "n",
-        "german": "Ticket"
+        "german": "Ticket",
+        "icon": "ticket.webp"
       },
       {
         "english": "timetable",
         "grammar": "m",
-        "german": "Fahrplan"
+        "german": "Fahrplan",
+        "icon": "fahrplan.webp",
+        "hard_icon": true
       },
       {
         "english": "bus stop",
         "grammar": "f",
         "german": "Haltestelle",
-        "conflicts": ["Bus"]
+        "icon": "haltestelle.webp",
+        "conflicts": [
+          "Bus"
+        ]
       },
       {
         "english": "platform / track",
         "grammar": "n",
-        "german": "Gleis"
+        "german": "Gleis",
+        "icon": "gleis.webp"
       },
       {
         "english": "suitcase",
         "grammar": "m",
         "german": "Koffer",
-        "conflicts": ["Reise"]
+        "icon": "koffer.webp",
+        "conflicts": [
+          "Reise"
+        ]
       },
       {
         "english": "delay",
         "grammar": "f",
-        "german": "Verspätung"
+        "german": "Verspätung",
+        "icon": "verspaetung.webp",
+        "hard_icon": true
       }
     ],
     "Wegbeschreibung": [
       {
         "english": "direction",
         "grammar": "f",
-        "german": "Richtung"
+        "german": "Richtung",
+        "icon": "richtung.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "geradeaus"
+        ]
       },
       {
         "english": "left",
         "grammar": "",
-        "german": "links"
+        "german": "links",
+        "icon": "links.webp",
+        "conflicts": [
+          "rechts"
+        ]
       },
       {
         "english": "right",
         "grammar": "",
-        "german": "rechts"
+        "german": "rechts",
+        "icon": "rechts.webp"
       },
       {
         "english": "straight ahead",
         "grammar": "",
-        "german": "geradeaus"
+        "german": "geradeaus",
+        "icon": "geradeaus.webp"
       },
       {
         "english": "intersection / junction",
         "grammar": "f",
-        "german": "Kreuzung"
+        "german": "Kreuzung",
+        "icon": "kreuzung.webp"
       },
       {
         "english": "bridge",
         "grammar": "f",
-        "german": "Brücke"
+        "german": "Brücke",
+        "icon": "bruecke.webp"
       },
       {
         "english": "square / plaza",
         "grammar": "m",
-        "german": "Platz"
+        "german": "Platz",
+        "icon": "platz.webp"
       },
       {
         "english": "way / path",
         "grammar": "m",
-        "german": "Weg"
+        "german": "Weg",
+        "icon": "weg.webp"
       },
       {
         "english": "near",
         "grammar": "",
-        "german": "nah"
+        "german": "nah",
+        "icon": "nah.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "weit"
+        ]
       },
       {
         "english": "far",
         "grammar": "",
-        "german": "weit"
+        "german": "weit",
+        "icon": "weit.webp",
+        "hard_icon": true
       }
     ],
     "Reise": [
@@ -171,56 +236,78 @@
         "english": "journey / trip",
         "grammar": "f",
         "german": "Reise",
-        "conflicts": ["Urlaub"]
+        "icon": "reise.webp",
+        "conflicts": [
+          "Urlaub"
+        ]
       },
       {
         "english": "holiday / vacation",
         "grammar": "m",
-        "german": "Urlaub"
+        "german": "Urlaub",
+        "icon": "urlaub.webp"
       },
       {
         "english": "hotel",
         "grammar": "n",
         "german": "Hotel",
-        "conflicts": ["Unterkunft"]
+        "icon": "hotel.webp",
+        "conflicts": [
+          "Unterkunft"
+        ]
       },
       {
         "english": "accommodation",
         "grammar": "f",
-        "german": "Unterkunft"
+        "german": "Unterkunft",
+        "icon": "unterkunft.webp",
+        "hard_icon": true
       },
       {
         "english": "passport",
         "grammar": "m",
         "german": "Pass",
-        "conflicts": ["Grenze"]
+        "icon": "pass.webp",
+        "conflicts": [
+          "Grenze"
+        ]
       },
       {
         "english": "border",
         "grammar": "f",
-        "german": "Grenze"
+        "german": "Grenze",
+        "icon": "grenze.webp"
       },
       {
         "english": "tourist (m)",
         "grammar": "m",
-        "german": "Tourist"
+        "german": "Tourist",
+        "icon": "tourist.webp"
       },
       {
         "english": "reservation / booking",
         "grammar": "f",
-        "german": "Reservierung"
+        "german": "Reservierung",
+        "icon": "reservierung.webp",
+        "hard_icon": true
       },
       {
         "english": "to arrive",
         "grammar": "",
         "german": "ankommen",
-        "conflicts": ["Ankunft"]
+        "icon": "ankommen.webp",
+        "conflicts": [
+          "Ankunft"
+        ]
       },
       {
         "english": "to depart / set off",
         "grammar": "",
         "german": "abfahren",
-        "conflicts": ["Abfahrt"]
+        "icon": "abfahren.webp",
+        "conflicts": [
+          "Abfahrt"
+        ]
       }
     ]
   }

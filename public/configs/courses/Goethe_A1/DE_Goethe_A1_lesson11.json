@@ -4,166 +4,220 @@
       {
         "english": "one",
         "grammar": "",
-        "german": "eins"
+        "german": "eins",
+        "icon": "eins.webp"
       },
       {
         "english": "two",
         "grammar": "",
-        "german": "zwei"
+        "german": "zwei",
+        "icon": "zwei.webp"
       },
       {
         "english": "three",
         "grammar": "",
-        "german": "drei"
+        "german": "drei",
+        "icon": "drei.webp"
       },
       {
         "english": "four",
         "grammar": "",
-        "german": "vier"
+        "german": "vier",
+        "icon": "vier.webp"
       },
       {
         "english": "five",
         "grammar": "",
-        "german": "fünf"
+        "german": "fünf",
+        "icon": "fuenf.webp"
       },
       {
         "english": "six",
         "grammar": "",
-        "german": "sechs"
+        "german": "sechs",
+        "icon": "sechs.webp"
       },
       {
         "english": "seven",
         "grammar": "",
-        "german": "sieben"
+        "german": "sieben",
+        "icon": "sieben.webp"
       },
       {
         "english": "eight",
         "grammar": "",
-        "german": "acht"
+        "german": "acht",
+        "icon": "acht.webp"
       },
       {
         "english": "nine",
         "grammar": "",
-        "german": "neun"
+        "german": "neun",
+        "icon": "neun.webp"
       },
       {
         "english": "ten",
         "grammar": "",
-        "german": "zehn"
+        "german": "zehn",
+        "icon": "zehn.webp"
       },
       {
         "english": "eleven",
         "grammar": "",
-        "german": "elf"
+        "german": "elf",
+        "icon": "elf.webp"
       },
       {
         "english": "twelve",
         "grammar": "",
-        "german": "zwölf"
+        "german": "zwölf",
+        "icon": "zwoelf.webp"
       }
     ],
     "Zahlen 13–1000": [
       {
         "english": "thirteen",
         "grammar": "",
-        "german": "dreizehn"
+        "german": "dreizehn",
+        "icon": "dreizehn.webp"
       },
       {
         "english": "fourteen",
         "grammar": "",
-        "german": "vierzehn"
+        "german": "vierzehn",
+        "icon": "vierzehn.webp"
       },
       {
         "english": "fifteen",
         "grammar": "",
-        "german": "fünfzehn"
+        "german": "fünfzehn",
+        "icon": "fuenfzehn.webp"
       },
       {
         "english": "sixteen",
         "grammar": "",
-        "german": "sechzehn"
+        "german": "sechzehn",
+        "icon": "sechzehn.webp"
       },
       {
         "english": "twenty",
         "grammar": "",
-        "german": "zwanzig"
+        "german": "zwanzig",
+        "icon": "zwanzig.webp"
       },
       {
         "english": "thirty",
         "grammar": "",
-        "german": "dreißig"
+        "german": "dreißig",
+        "icon": "dreissig.webp"
       },
       {
         "english": "forty",
         "grammar": "",
-        "german": "vierzig"
+        "german": "vierzig",
+        "icon": "vierzig.webp"
       },
       {
         "english": "fifty",
         "grammar": "",
-        "german": "fünfzig"
+        "german": "fünfzig",
+        "icon": "fuenfzig.webp"
       },
       {
         "english": "hundred",
         "grammar": "",
-        "german": "hundert"
+        "german": "hundert",
+        "icon": "hundert.webp"
       },
       {
         "english": "thousand",
         "grammar": "",
-        "german": "tausend"
+        "german": "tausend",
+        "icon": "tausend.webp"
       }
     ],
     "Mengen und Maße": [
       {
         "english": "much / a lot",
         "grammar": "",
-        "german": "viel"
+        "german": "viel",
+        "icon": "viel.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "wenig"
+        ]
       },
       {
         "english": "little / few",
         "grammar": "",
-        "german": "wenig"
+        "german": "wenig",
+        "icon": "wenig.webp",
+        "hard_icon": true
       },
       {
         "english": "all",
         "grammar": "",
-        "german": "alle"
+        "german": "alle",
+        "icon": "alle.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "viel"
+        ]
       },
       {
         "english": "no / not any",
         "grammar": "",
-        "german": "kein"
+        "german": "kein",
+        "icon": "kein.webp",
+        "hard_icon": true
       },
       {
         "english": "some",
         "grammar": "",
-        "german": "einige"
+        "german": "einige",
+        "icon": "einige.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "wenig"
+        ]
       },
       {
         "english": "kilogram",
         "grammar": "n",
-        "german": "Kilogramm"
+        "german": "Kilogramm",
+        "icon": "kilogramm.webp",
+        "hard_icon": true,
+        "conflicts": [
+          "Gramm"
+        ]
       },
       {
         "english": "litre",
         "grammar": "m",
-        "german": "Liter"
+        "german": "Liter",
+        "icon": "liter.webp"
       },
       {
         "english": "gram",
         "grammar": "n",
-        "german": "Gramm"
+        "german": "Gramm",
+        "icon": "gramm.webp",
+        "hard_icon": true
       },
       {
         "english": "half",
         "grammar": "f",
-        "german": "Hälfte"
+        "german": "Hälfte",
+        "icon": "haelfte.webp",
+        "conflicts": [
+          "Stück"
+        ]
       },
       {
         "english": "piece",
         "grammar": "n",
-        "german": "Stück"
+        "german": "Stück",
+        "icon": "stueck.webp"
       }
     ]
   }
